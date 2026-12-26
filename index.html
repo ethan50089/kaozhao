@@ -170,6 +170,33 @@ details.how summary::-webkit-details-marker{display:none}
 details.how summary b::before{content:'＋';margin-right:10px;color:var(--mute)}
 details.how[open] summary b::before{content:'－'}
 details.how>div{padding:0 16px 14px}
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rank>li{display:grid;grid-template-columns:40px minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px 16px;align-items:start;padding:14px 16px;border:1px solid var(--line2);border-radius:8px;background:#FFFEFB}
+.rank .no{width:34px;height:34px;border-radius:50%;background:var(--brown);color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:17px;font-weight:700}
+.rank .nm{font-weight:700;font-size:16px;line-height:1.45}
+.rank small{display:block;font-size:12px;color:var(--mute);margin-bottom:2px}
+.rank .big{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--brown);line-height:1.3}
+.rank .why{grid-column:2/-1;font-size:13px;color:var(--ink2);line-height:1.7;border-top:1px dashed var(--line);padding-top:8px}
+.rank select{height:32px;border:1px solid #D8C8B6;border-radius:6px;background:var(--paper);color:var(--ink);font:inherit;font-size:13px;padding:0 6px}
+.seg{display:inline-flex;gap:4px;padding:4px;background:#EFE6DA;border-radius:8px}
+.seg button{min-height:34px;padding:0 12px;border:0;border-radius:6px;background:none;color:var(--ink2);font-size:13px;font-weight:700}
+.seg button[aria-pressed="true"]{background:var(--paper);color:var(--brown);box-shadow:0 1px 2px rgba(94,58,47,.1)}
+.gantt{position:relative;min-width:760px}
+.g-head,.g-row{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center}
+.g-head{height:28px;font-size:12px;color:var(--mute)}
+.g-row{min-height:46px;border-top:1px solid var(--line2)}
+.g-row>span:first-child{font-size:13px;font-weight:700;padding-right:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.g-track{position:relative;height:46px}
+.g-tick{position:absolute;top:0;bottom:0;border-left:1px solid #EFE6DA}
+.g-tick span{position:absolute;top:6px;left:4px;white-space:nowrap}
+.g-prep{position:absolute;top:15px;height:16px;border-radius:4px;background:#E8D5BF;border:1px solid #CFAF8E}
+.g-reg{position:absolute;top:9px;width:3px;height:28px;border-radius:2px;background:#D9A441}
+.g-exam{position:absolute;top:13px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--brown);border:3px solid #FFFCF7;box-shadow:0 0 0 1px var(--brown)}
+.g-lab{position:absolute;top:13px;font-size:12px;font-weight:700;color:var(--brown);white-space:nowrap}
+.g-today{position:absolute;top:0;bottom:0;width:2px;background:#5E8A4A;z-index:1}
+.g-today span{position:absolute;top:-2px;left:5px;font-size:11px;font-weight:700;color:#3F6233;white-space:nowrap;background:var(--paper);padding:0 3px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:var(--ink2);margin-top:10px}
+.legend i{display:inline-block;vertical-align:-2px;margin-right:6px}
 footer.foot{margin-top:40px;border-top:1px solid var(--line);padding-top:12px;padding-bottom:28px;font-size:12px;color:var(--mute);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -181,7 +208,7 @@ footer.foot{margin-top:40px;border-top:1px solid var(--line);padding-top:12px;pa
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media (max-width:1100px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hero .art{display:none}}
 @media (max-width:980px){.hdr{grid-template-columns:1fr auto;padding:10px 20px}.steps{grid-column:1/-1;grid-row:2;justify-self:stretch}.step{min-width:0;flex:1 1 0}.wrap{padding:0 20px}}
-@media (max-width:760px){.grid2,.hero,.pick{grid-template-columns:1fr}.hero h1{font-size:25px}.route{grid-template-columns:1fr}.route i{transform:rotate(90deg);justify-self:center}.tl button{grid-template-columns:90px minmax(0,1fr)}.tl button>span:last-child{grid-column:2}.pagehead h1{font-size:26px}.step{font-size:13.5px;gap:5px;padding:0 6px}.step .n{width:20px;height:20px;font-size:12px}.logo b{font-size:20px}.logo svg{width:32px;height:32px}.hbtns .btn{min-width:0!important;padding:0 12px;font-size:14px;min-height:40px}.hdr{gap:10px;padding:10px 16px}.hero{padding:18px}.hero .txt{padding-left:12px}}
+@media (max-width:760px){.rank>li{grid-template-columns:40px minmax(0,1fr)}.rank>li>div{grid-column:2}.grid2,.hero,.pick{grid-template-columns:1fr}.hero h1{font-size:25px}.route{grid-template-columns:1fr}.route i{transform:rotate(90deg);justify-self:center}.tl button{grid-template-columns:90px minmax(0,1fr)}.tl button>span:last-child{grid-column:2}.pagehead h1{font-size:26px}.step{font-size:13.5px;gap:5px;padding:0 6px}.step .n{width:20px;height:20px;font-size:12px}.logo b{font-size:20px}.logo svg{width:32px;height:32px}.hbtns .btn{min-width:0!important;padding:0 12px;font-size:14px;min-height:40px}.hdr{gap:10px;padding:10px 16px}.hero{padding:18px}.hero .txt{padding-left:12px}}
 </style>
 </head>
 <body>
@@ -262,7 +289,7 @@ const IND_FIRST = { bank: 'planner', ins: 'life_agent', sec: 'broker' };
 // ======================================================================
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const S = { screen: 'home', jobId: 'planner', certId: 'trust', picked: {},
-  level: 'zero', time: 'long', style: 'full', showAll: false, panel: false, cmp: false };
+  level: 'zero', time: 'long', style: 'full', showAll: false, panel: false, cmp: false, prep: {}, planMode: 'seq' };
 let LIVE = { generated_at: null, sessions: [], log: [], books: [] };
 // MODE：server = 用 server.py 開啟（可更新）；static = 公開網站（只讀，資料由組員電腦上傳）；none = 直接開檔案
 let STATUS = null, SERVER = true, MODE = 'server', pollTimer = null;
@@ -600,6 +627,116 @@ function compareTable(id) {
 
 const pickedIds = () => Object.keys(S.picked).filter(id => CERTS[id]);
 
+// ======================================================================
+// 證照排序：依「必要性」與「時間性」排出考照順序，並算出每張證照最晚何時要開始準備
+// ======================================================================
+// 建議準備週數（學過一些的人；零基礎 ×1.5、本科系 ×0.7）。不是官方資料，使用者可自行調整
+const PREP_WEEKS = { ethics: 2, trust: 6, life: 3, invest: 4, fp: 6, sec: 4, senior: 8, fut: 4, credit: 5, fx: 5, risk: 3, aml: 4, prop: 3 };
+const LEVEL_X = { zero: 1.5, some: 1, major: 0.7 };
+const COMMON_NEED = ['trust', 'life', 'prop', 'sec', 'fut'];
+const SHORT = { trust: '信託', life: '人身保險', prop: '財產保險', sec: '證券商業務員', fut: '期貨商業務員' };     // 要另外具備「金融市場常識與職業道德」合格的證照
+const PREREQ = { invest: 'life' };                               // 投資型：報名截止前要先通過人身保險業務員
+// 研訓院 2027 年筆試（已公告；場次頁抓不到筆試，所以列在這裡）：[測驗日, 報名截止]
+const WRITTEN = { trust: [['2027-04-11', '2027-03-22'], ['2027-10-16', '2027-09-20']], fp: [['2027-03-14', '2027-02-22'], ['2027-11-20', '2027-11-01']],
+  credit: [['2027-03-14', '2027-02-22'], ['2027-10-16', '2027-09-20']], fx: [['2027-04-11', '2027-03-22'], ['2027-11-20', '2027-11-01']],
+  risk: [['2027-04-11', '2027-03-22'], ['2027-11-20', '2027-11-01']], aml: [['2027-04-11', '2027-03-22']] };
+const FULL = /額滿|已發完|截止|停止/;
+const dOf = s => new Date(s + 'T00:00:00Z'), sOf = d => d.toISOString().slice(0, 10);
+const addD = (s, n) => sOf(new Date(dOf(s).getTime() + n * 864e5)), diffD = (a, b) => Math.round((dOf(b) - dOf(a)) / 864e5);
+const md = s => s ? `${+s.slice(5, 7)}/${+s.slice(8, 10)}` : '';
+const prepWeeks = id => S.prep[id] || Math.max(1, Math.round((PREP_WEEKS[id] || 4) * LEVEL_X[S.level]));
+
+function examOptions(id) {
+  // 這張證照今天以後、還沒額滿的場次（爬蟲抓到的）＋研訓院已公告的筆試
+  const opts = liveFor(id).filter(r => !FULL.test(r.status || '') && r.seats !== '0')
+    .map(r => ({ date: r.date, reg: r.reg_end || '', org: ORG_SHORT[r.org] || r.org, mode: r.mode || '', fee: r.fee_min }));
+  (WRITTEN[id] || []).forEach(([d, reg]) => { if (d >= today) opts.push({ date: d, reg, org: '研訓院', mode: '筆試', fee: CERTS[id].fee, written: true }); });
+  return opts.sort((a, b) => a.date.localeCompare(b.date) || (b.written ? 1 : -1));
+}
+function earliest(opts, from, weeks, after) {
+  // 最早「來得及」的場次：考試日 ≥ 開始準備日 + 準備時間，報名還沒截止（有先修條件時，先修考完一週後才報名）
+  return opts.find(o => o.date >= addD(from, weeks * 7) && (!o.reg || o.reg >= today) && (!after || (o.reg || o.date) >= addD(after, 7)));
+}
+function planCerts(ids) {
+  const job = JOBS[S.jobId], needEthics = ids.filter(x => COMMON_NEED.indexOf(x) >= 0);
+  const rows = ids.map(id => {
+    const tier = id === 'ethics' && needEthics.length ? 4 : job.must.indexOf(id) >= 0 ? 3 : job.plus.indexOf(id) >= 0 ? 2 : 1;
+    const need = tier === 4 ? `共同科目：${needEthics.map(x => SHORT[x]).join('、')}都要另外具備它，所以排最前面`
+      : tier === 3 ? `「${job.name}」的必備證照` : tier === 2 ? `「${job.name}」的加分證照` : `不在「${job.name}」的建議清單，排在後面`;
+    const opts = examOptions(id), first = earliest(opts, today, prepWeeks(id));
+    return { id, tier, need, opts, first, weeks: prepWeeks(id) };
+  });
+  // 排序：必要性高的在前；必要性相同時，越早能考的越前面；最後確保先修證照排在前面
+  rows.sort((a, b) => b.tier - a.tier || ((a.first || {}).date || '9999').localeCompare((b.first || {}).date || '9999'));
+  Object.keys(PREREQ).forEach(id => { const i = rows.findIndex(r => r.id === id), j = rows.findIndex(r => r.id === PREREQ[id]);
+    if (i >= 0 && j > i) rows.splice(i, 0, rows.splice(j, 1)[0]); });
+  // 排時程：一次專心準備一張（考完下一張才開始）或同時準備
+  let cursor = today; const done = {};
+  rows.forEach(r => {
+    const from = S.planMode === 'seq' ? cursor : today, after = PREREQ[r.id] && done[PREREQ[r.id]];
+    r.pick = earliest(r.opts, from, r.weeks, after);
+    if (r.pick) {
+      r.start = addD(r.pick.date, -r.weeks * 7); if (r.start < from) r.start = from;
+      done[r.id] = r.pick.date; cursor = addD(r.pick.date, 1);
+      if (!r.pick.written && /電腦/.test(r.pick.mode)) r.cheaper = r.opts.find(o => o.written && o.date > r.pick.date && (!o.reg || o.reg >= today));
+    }
+    // 排不下或排得很晚時說明原因
+    const cbt = r.opts.filter(o => /電腦/.test(o.mode)), lastCbt = cbt.length ? cbt[cbt.length - 1].date : '';
+    if (lastCbt && (!r.pick || r.pick.date > lastCbt) && /研訓院/.test(cbt[0].org))
+      r.later = `研訓院電腦應試每月陸續開放（目前排到 ${md(lastCbt)}），之後公告的場次可能更早，更新資料後會重新排。`;
+    if (!r.pick) r.miss = !r.opts.some(o => !o.reg || o.reg >= today) ? `目前公告的場次報名都已截止${r.id === 'invest' ? '（保發中心只列出目前可報名的場次）' : ''}，等下一批場次公告。`
+      : after ? `要先考過${SHORT[PREREQ[r.id]] || CERTS[PREREQ[r.id]].name}（${md(after)}），目前公告的場次排不到那之後。`
+      : `目前公告的場次都來不及準備 ${r.weeks} 週（最後一場 ${md(r.opts[r.opts.length - 1].date)}），可以縮短準備時間或等下一批場次。`;
+  });
+  return rows;
+}
+
+function rankSection(ids) {
+  const rows = planCerts(ids), ok = rows.filter(r => r.pick);
+  const seg = (key, list) => `<span class="seg">${list.map(([v, l]) => `<button type="button" data-act="plan" data-key="${key}" data-val="${v}" aria-pressed="${S[key] === v}">${l}</button>`).join('')}</span>`;
+  const items = rows.map((r, i) => { const c = CERTS[r.id], p = r.pick, left = p ? diffD(today, r.start) : 0, regLeft = p && p.reg ? diffD(today, p.reg) : null;
+    const tag = r.tier === 4 ? '<span class="pill p-brown">共同科目</span>' : r.tier === 3 ? '<span class="pill p-brown">必備</span>' : r.tier === 2 ? '<span class="pill p-amber">加分</span>' : '<span class="pill p-beige">其他</span>';
+    const warn = !p ? '' : left <= 0 ? '<span class="pill p-amber">今天就要開始準備</span>' : regLeft != null && regLeft <= 7 ? `<span class="pill p-amber">報名 ${regLeft} 天後截止</span>` : '';
+    return `<li><span class="no">${i + 1}</span>
+      <div><div class="tags" style="margin-bottom:4px">${tag}${PREREQ[r.id] && ids.indexOf(PREREQ[r.id]) >= 0 ? `<span class="pill p-amber">先考過${esc(CERTS[PREREQ[r.id]].name.replace(/資格測驗$/, ''))}</span>` : ''}${warn}</div>
+        <button type="button" data-act="tab" data-id="${r.id}" class="nm" style="border:0;background:none;padding:0;text-align:left;color:var(--ink);font-family:inherit">${esc(c.name)}</button>
+        <div style="font-size:13px;color:var(--ink2);margin-top:4px">準備時間 <select data-act="prep" data-id="${r.id}" aria-label="${esc(c.name)}的準備週數">${[1, 2, 3, 4, 5, 6, 8, 10, 12].concat(r.weeks).filter((v, k, a) => a.indexOf(v) === k).sort((a, b) => a - b).map(w => `<option value="${w}" ${w === r.weeks ? 'selected' : ''}>${w} 週</option>`).join('')}</select></div></div>
+      <div><small>建議考試</small>${p ? `<div class="big">${esc(fmtDate(p.date))}</div><div style="font-size:13px;color:var(--ink2)">${esc(p.org)}　${esc(p.mode)}${p.reg ? `<br>報名截止 ${esc(fmtDate(p.reg))}` : '<br>名額有限，額滿即止'}</div>` : '<div style="font-size:14px;font-weight:700;color:var(--amberT)">目前公告的場次排不下</div>'}</div>
+      <div><small>最晚開始準備</small>${p ? `<div class="big">${esc(fmtDate(r.start))}</div><div style="font-size:13px;color:var(--ink2)">${left <= 0 ? '就是現在' : `還有 ${left} 天`}</div>` : '<div style="font-size:13px;color:var(--ink2)">等下一批場次公告後再更新資料</div>'}</div>
+      <p class="why">${esc(r.need)}。${p ? `準備 ${r.weeks} 週，最早來得及的是 ${md(p.date)} 的場次。` : ''}${r.miss ? esc(r.miss) : ''}${r.later ? esc(r.later) : ''}${r.cheaper ? `想省報名費可改考 ${md(r.cheaper.date)} 研訓院筆試（報名 ${md(r.cheaper.reg)} 截止，NT$${Number(r.cheaper.fee).toLocaleString()}），電腦應試費用較高。` : ''}</p></li>`; }).join('');
+  // 時間軸
+  let gantt = '';
+  if (ok.length) {
+    const end = addD(ok.reduce((m, r) => r.pick.date > m ? r.pick.date : m, today), 14), span = Math.max(diffD(today, end), 45);
+    const x = s => Math.min(100, Math.max(0, diffD(today, s) / span * 100));
+    const ticks = []; let m = today.slice(0, 7) + '-01';
+    while (m <= end) { if (m > today) ticks.push(m); const d = dOf(m); d.setUTCMonth(d.getUTCMonth() + 1); m = sOf(d); }
+    gantt = `<div class="scroll" style="margin-top:20px"><div class="gantt">
+      <div class="g-head"><span></span><div class="g-track" style="height:28px">${ticks.map(t => `<div class="g-tick" style="left:${x(t)}%"><span>${+t.slice(5, 7)} 月${t.slice(5, 7) === '01' ? `（${t.slice(0, 4)}）` : ''}</span></div>`).join('')}</div></div>
+      ${rows.map((r, i) => `<div class="g-row"><span title="${esc(CERTS[r.id].name)}">${i + 1}. ${esc(CERTS[r.id].name)}</span><div class="g-track">
+        ${ticks.map(t => `<div class="g-tick" style="left:${x(t)}%"></div>`).join('')}
+        ${i === 0 ? `<div class="g-today" style="left:0"><span>今天 ${md(today)}</span></div>` : '<div class="g-today" style="left:0"></div>'}
+        ${r.pick ? `<div class="g-prep" style="left:${x(r.start)}%;width:${Math.max(0.6, x(r.pick.date) - x(r.start))}%" title="準備期間 ${fmtDate(r.start)} – ${fmtDate(r.pick.date)}"></div>
+          ${r.pick.reg && r.pick.reg <= end ? `<div class="g-reg" style="left:${x(r.pick.reg)}%" title="報名截止 ${fmtDate(r.pick.reg)}"></div>` : ''}
+          <div class="g-exam" style="left:${x(r.pick.date)}%" title="考試 ${fmtDate(r.pick.date)}"></div>
+          <span class="g-lab" style="${x(r.pick.date) > 85 ? `right:${100 - x(r.pick.date) + 2}%` : `left:calc(${x(r.pick.date)}% + 14px)`}">${md(r.pick.date)}</span>` : '<span class="g-lab" style="left:10px;color:var(--amberT)">場次排不下</span>'}
+      </div></div>`).join('')}
+    </div></div>
+    <div class="legend"><span><i style="width:22px;height:10px;border-radius:3px;background:#E8D5BF;border:1px solid #CFAF8E"></i>準備期間</span><span><i style="width:3px;height:14px;background:#D9A441;border-radius:2px"></i>報名截止</span><span><i style="width:12px;height:12px;border-radius:50%;background:var(--brown)"></i>考試日</span><span><i style="width:2px;height:14px;background:#5E8A4A"></i>今天</span></div>`;
+  }
+  const last = ok.length ? ok.reduce((m, r) => r.pick.date > m ? r.pick.date : m, '') : '';
+  return `<section class="card" id="rank">
+    <div class="cardhead" style="margin-bottom:4px"><h2>證照排序</h2>${last ? `<span style="font-size:14px;color:var(--ink2)">照這個順序，預計 <b class="serif" style="font-size:20px;color:var(--brown)">${esc(fmtDate(last))}</b> 全部考完</span>` : ''}</div>
+    <p class="mute" style="font-size:14px;margin-bottom:14px">依「必要性」（共同科目 → 必備 → 加分）與「時間性」（最早來得及的場次）排出建議順序，並算出最晚要在哪一天開始準備。</p>
+    <div class="row" style="flex-wrap:wrap;gap:10px 18px;margin-bottom:14px">
+      <span class="row" style="gap:8px;font-size:14px;font-weight:700;color:var(--ink2)">你的熟悉度 ${seg('level', [['zero', '零基礎'], ['some', '學過一些'], ['major', '本科系']])}</span>
+      <span class="row" style="gap:8px;font-size:14px;font-weight:700;color:var(--ink2)">準備方式 ${seg('planMode', [['seq', '一次準備一張'], ['par', '同時準備']])}</span></div>
+    <ol class="rank">${items}</ol>
+    ${gantt}
+    <p class="mute" style="margin-top:12px;font-size:12px;line-height:1.7">準備週數是本網站的建議值（依證照份量估計，零基礎 ×1.5、本科系 ×0.7），可以在每張證照自行調整。場次取自最新抓取的資料，已排除額滿、截止的場次；研訓院筆試依 2027 年已公告時程。「一次準備一張」表示考完一張才開始準備下一張。報名前請以各主辦單位官網為準。</p>
+  </section>`;
+}
+
 function tabsBar(act, ids, cur, extra) {
   // 分頁：我加入的證照（extra = 正在看、但還沒加入的那張）
   const all = extra && ids.indexOf(extra) < 0 ? [extra].concat(ids) : ids;
@@ -673,6 +810,7 @@ function certView() {
     <div class="pagehead"><div><p class="crumb"><span>我的證照</span></p><h1>考照時程與報考資訊</h1><p>集中管理已加入的證照及考試安排。</p></div>
       <button type="button" class="btn o" data-act="go" data-scr="home">＋ 回到選職位加更多</button></div>
     ${ids.length ? myTimeline(ids) : ''}
+    ${ids.length ? rankSection(ids) : ''}
     ${tabsBar('tab', ids, id, S.browsing ? id : null)}
     <div id="detail" class="fade">${certDetail(id)}</div>
   </main>`;
@@ -737,6 +875,7 @@ document.addEventListener('click', e => {
   else if (a === 'books') { S.bookId = t.dataset.id; S.screen = 'books'; render(); window.scrollTo(0, 0); }
   else if (a === 'addMust') { const p = Object.assign({}, S.picked); JOBS[S.jobId].must.forEach(x => { p[x] = 1; }); S.picked = p; render(); }
   else if (a === 'pick') { S[t.dataset.key] = t.dataset.val; render(); }
+  else if (a === 'plan') { S[t.dataset.key] = t.dataset.val; if (t.dataset.key === 'level') S.prep = {}; render(); }
   else if (a === 'cmp') { S.cmp = !S.cmp; render(); if (S.cmp) scrollToEl('#cmp'); }
   else if (a === 'top') { if (t.dataset.to) scrollToEl(t.dataset.to); else window.scrollTo({ top: 0, behavior: 'smooth' }); }
   else if (a === 'clear') { S.picked = {}; document.querySelectorAll('button[data-act="toggle"][aria-pressed="true"]').forEach(b => { if (!b.closest('#cart')) b.outerHTML = togBtn(b.dataset.id, b.classList.contains('big')); }); const cart = document.getElementById('cart'); if (cart) cart.innerHTML = cartHTML(); renderHeader(); }
@@ -748,6 +887,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => {
   const t = e.target;
+  if (t.dataset.act === 'prep') { S.prep = Object.assign({}, S.prep, { [t.dataset.id]: +t.value }); render(); return; }
   if (t.dataset.act === 'job' || t.dataset.act === 'ind') {
     const id = t.dataset.act === 'job' ? t.value : IND_FIRST[t.value]; set({ jobId: id });
   }
