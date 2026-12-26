@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金融考照通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4EEE6;--paper:#FFFCF7;--hdr:#FDFAF4;--line:#E5D9C9;--line2:#EEE5D8;--ink:#3B2A21;--ink2:#5E4B3F;--mute:#8C7A6C;
+  --brown:#86503D;--brownD:#6C3E2F;--deep:#5E3A2F;--beige:#EFE5D6;--beige2:#F7F1E8;--strip:#F7EAD4;
+  --amber:#F6E4C3;--amberT:#8A5A1A;--green:#E4EDDD;--greenT:#4B6A3B;--serif:'Noto Serif TC','Songti TC','PMingLiU',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:'Noto Sans TC',system-ui,sans-serif;color:var(--ink);font-size:15px;line-height:1.6}
+a{color:var(--brown)}a:hover{color:var(--brownD)}
+button,select{font-family:inherit}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.6}
+:focus-visible{outline:3px solid #D2A77F;outline-offset:2px}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:700;color:var(--ink)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.serif{font-family:var(--serif)}
+.mute{color:var(--mute)}
+.row{display:flex;align-items:center;gap:10px}
+.between{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+/* 按鈕 */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:0 18px;border-radius:6px;border:1px solid var(--brown);background:var(--brown);color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background-color .15s,border-color .15s,color .15s,transform .1s}
+.btn:hover{background:var(--brownD);border-color:var(--brownD);color:#FFFFFF}
+.btn.o{background:var(--paper);border-color:#D8C8B6;color:var(--brown)}
+.btn.o:hover{background:#F6EEE3;border-color:#C9B39B;color:var(--brownD)}
+.btn.on{background:#F3EBDF;border-color:#D8C8B6;color:var(--brown)}
+.btn.sm{min-height:34px;padding:0 14px;font-size:14px}
+.btn.big{min-height:48px;padding:0 26px}
+.btn:not(:disabled):active{transform:scale(.97)}
+/* 標籤 */
+.pill{display:inline-flex;align-items:center;padding:3px 9px;border-radius:4px;font-size:12px;font-weight:700;line-height:1.5;white-space:nowrap}
+.p-beige{background:#EEE4D6;color:#76604F}.p-green{background:var(--green);color:var(--greenT)}.p-amber{background:var(--amber);color:var(--amberT)}.p-brown{background:var(--brown);color:#FFFFFF}
+/* 卡片 */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px 20px 22px;box-shadow:0 2px 0 rgba(94,58,47,.05)}
+.card+.card{margin-top:16px}
+.grid2>.card{margin-top:0}
+.cardhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:14px}
+.cardhead h2{font-size:22px}
+.crumb{font-size:13px;font-weight:700;color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 10px}
+.crumb span+span::before{content:'›';margin-right:10px;color:var(--mute)}
+.pagehead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 20px;margin:26px 0 16px}
+.pagehead h1{font-size:32px;line-height:1.35;margin:4px 0 4px}
+.pagehead p{font-size:15px;color:var(--ink2)}
+/* 頁首 */
+.top{position:sticky;top:0;z-index:5}
+header{background:var(--hdr);border-bottom:1px solid var(--line)}
+.hdr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:12px 32px}
+.logo{display:flex;align-items:center;gap:12px;border:0;background:none;padding:4px 0;color:var(--ink);justify-self:start}
+.logo b{font-family:var(--serif);font-size:24px;letter-spacing:1px;white-space:nowrap}
+.logo svg{flex:none}
+.steps{display:flex;gap:4px;padding:5px;background:#EFE6DA;border-radius:8px}
+.step{white-space:nowrap;position:relative;display:flex;align-items:center;gap:10px;min-width:150px;min-height:42px;padding:0 14px;border:0;border-radius:6px;background:none;color:var(--ink2);font-size:16px;font-weight:700}
+.step .n{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#E2D5C4;color:var(--ink2);font-size:13px}
+.step[aria-current="step"]{background:var(--paper);color:var(--brown);box-shadow:0 1px 2px rgba(94,58,47,.08)}
+.step[aria-current="step"] .n{background:var(--brown);color:#FFFFFF}
+.step[aria-current="step"]::after{content:'';position:absolute;left:12px;right:12px;bottom:3px;height:3px;border-radius:2px;background:var(--brown)}
+.step .cnt{margin-left:auto;min-width:22px;padding:0 6px;border-radius:4px;background:var(--green);color:var(--greenT);font-size:12px;text-align:center}
+.hbtns{display:flex;align-items:center;gap:10px;justify-self:end;position:relative}
+.menu{position:absolute;right:0;top:50px;z-index:6;display:flex;flex-direction:column;min-width:240px;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 28px rgba(94,58,47,.16);overflow:hidden}
+.menu a{padding:12px 16px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a+a{border-top:1px solid var(--line2)}
+.menu a:hover{background:var(--beige2)}
+.menu a span{display:block;font-size:12px;color:var(--mute)}
+.strip{background:var(--strip);border-bottom:1px solid #EBDCC3;font-size:13px;color:#8A6A43}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 18px;min-height:38px;padding-top:6px;padding-bottom:6px}
+.strip b{color:#7A5530;white-space:nowrap}
+.dot{width:7px;height:7px;border-radius:50%;background:#C08F5E;flex:none}
+.strip .ok{color:#3F6233}.strip .ok .dot{background:#5E8A4A}
+.strip .err{color:#9A3A26}.strip .err .dot{background:#B5533C}
+.x{border:0;background:none;color:inherit;font-size:18px;min-width:32px;min-height:32px;line-height:1}
+/* 首頁 */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) 180px minmax(0,1fr);align-items:center;gap:24px;margin-top:22px;padding:22px 26px;border:1px solid #DFCDB6;border-radius:10px;background:linear-gradient(100deg,#F6ECDF 0%,#EEDFCB 60%,#E8D6BF 100%)}
+.hero .txt{border-left:3px solid #C49C78;padding-left:16px}
+.hero .lead{font-size:14px;color:var(--ink2)}
+.hero h1{font-size:clamp(30px,3vw,40px);line-height:1.35;margin:6px 0 10px;letter-spacing:1px}
+.hero h1 span{white-space:nowrap}
+.hero .sub{font-size:15px;color:var(--ink2)}
+.pick{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:12px}
+.pick label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:var(--ink2)}
+.pick select{height:46px;border:1px solid #D8C8B6;border-radius:6px;padding:0 12px;font-size:16px;font-weight:700;color:var(--ink);background:var(--paper);appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%235E4B3F' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.jobhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 20px;margin:24px 0 14px}
+.jobhead h2{font-size:30px;margin:4px 0}
+.jobhead p{color:var(--ink2)}
+.ccard{position:relative;display:flex;flex-direction:column;gap:12px;background:var(--paper);border:1px solid var(--line2);border-radius:8px;padding:16px 18px 16px 24px}
+.ccard::before{content:'';position:absolute;left:8px;top:14px;bottom:14px;width:4px;border-radius:2px;background:#D9C2A8}
+.ccard .nm{font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.45;color:var(--ink);border:0;background:none;padding:0;text-align:left}
+.ccard .nm:hover{color:var(--brown)}
+.ccard .fee{text-align:right;flex:none}
+.ccard .fee small{display:block;font-size:12px;color:var(--mute)}
+.ccard .fee b{font-family:var(--serif);font-size:23px;color:var(--brown)}
+.ccard .nx{font-size:14px;font-weight:700;color:var(--ink2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.acts{display:flex;gap:10px;margin-top:auto}.acts .btn{flex:1 1 0}
+.chip{padding:3px 10px;border-radius:4px;font-size:13px;font-weight:700}
+.route{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:6px}
+.route span{padding:10px 12px;border:1px solid #E3D4C0;border-radius:6px;background:#F1E7D8;text-align:center;font-size:15px;font-weight:700;color:var(--ink2)}
+.route i{font-style:normal;color:var(--ink2);font-size:18px}
+.empty{padding:22px;border:1px solid var(--line);border-radius:8px;background:var(--beige2);text-align:center}
+.empty .ic{width:36px;height:36px;margin:0 auto 6px;border-radius:6px;background:#EFE2D0;color:var(--brown);display:flex;align-items:center;justify-content:center;font-size:22px}
+.olist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.olist li{display:flex;align-items:center;gap:12px;padding:6px 10px;border:1px solid var(--line2);border-radius:6px;background:#FFFEFB;font-size:15px}
+.num{flex:none;width:26px;height:26px;border-radius:5px;background:#EFE3D2;color:var(--brown);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+/* 看證照 */
+.tl{display:grid;gap:10px}
+.tl button{width:100%;display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6px 16px;padding:12px 16px;border:1px solid var(--line2);border-radius:8px;background:#FBF7F0;text-align:left;color:var(--ink)}
+.tl button[aria-current="true"]{background:#EFE4D3;border-color:#D9C6AE}
+.tl .d{font-family:var(--serif);font-size:23px;font-weight:700;color:var(--brown)}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 6px;margin:16px 0 14px}
+.tab{flex:none;position:relative;display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:42px;max-width:380px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink2);font-size:14px;font-weight:700}
+.tab span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tab small{font-size:12px;font-weight:500;color:var(--mute);white-space:nowrap}
+.tab[aria-selected="true"]{background:#EFE6DA;border-color:#CDB79D;color:var(--ink)}
+.tab[aria-selected="true"]::after{content:'';position:absolute;left:10px;right:10px;bottom:2px;height:3px;border-radius:2px;background:var(--brown)}
+.kv{display:flex;flex-wrap:wrap;gap:4px 20px;padding:13px 0;border-bottom:1px solid var(--line2)}
+.kv>span:first-child{flex:0 0 90px;color:var(--ink2)}
+.kv>span:last-child{flex:1 1 280px;min-width:0;font-weight:700}
+.st{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:center;padding:8px 0}
+.st .num{width:34px;height:34px;font-size:15px}
+.st small{display:block;font-size:13px;color:var(--ink2)}
+.st .big{font-family:var(--serif);font-size:23px;font-weight:700;color:var(--brown);line-height:1.35}
+.st .txt{font-size:15px;font-weight:700;color:var(--ink)}
+.note{margin-top:14px;padding:12px 14px;border:1px solid #EFD9B4;border-radius:6px;background:#FAEEDB;color:#7A5420;font-size:13px;line-height:1.7}
+.tb{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:14px}
+.tb th,.tb td{padding:11px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line2);line-height:1.6}
+.tb thead th{background:#EFE4D3;color:var(--brown);font-size:13px;font-weight:700;vertical-align:middle}
+.tb tbody tr:last-child>*{border-bottom:0}
+.tb tbody th{font-weight:700}
+.warn{color:#9A6A2A}
+.scroll{overflow-x:auto}
+.bookcta{background:#EFE5D6;border-color:#E2D3BE}
+/* 參考書 */
+.qbox{background:#FBF7F1;border:1px solid var(--line);border-radius:8px;padding:18px 18px 20px}
+.q{padding:14px 0}.q+.q{border-top:1px solid var(--line2)}
+.q h3{font-family:inherit;font-size:16px;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--brown);font-size:14px;font-weight:700}
+.opt::before{content:'';width:12px;height:12px;border-radius:50%;border:1.5px solid #C9B6A2;flex:none}
+.opt[aria-pressed="true"]{background:var(--brown);border-color:var(--brown);color:#FFFFFF}
+.opt[aria-pressed="true"]::before{border:3px solid #FFFFFF;background:var(--brown)}
+.rec{border-radius:8px;padding:18px 20px}
+.rec>div{border-left:2px solid #B98E6E;padding-left:14px;display:flex;flex-direction:column;gap:8px;height:100%}
+.rec h3{font-size:21px;line-height:1.45}
+.rec.main{background:var(--deep);color:#EDE0D2}
+.rec.main h3{color:#FFFFFF}
+.rec.main .by{color:#E3CDB6}
+.rec.side{background:#F3EADC;border:1px solid var(--line)}
+.rec.side h3{font-size:18px}
+.rec.side .by{color:var(--brown)}
+.by{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700}
+.bars{display:inline-flex;gap:3px;vertical-align:-1px}
+.bars i{width:10px;height:10px;border-radius:2px;background:#E7DCCD}
+.bars i.f{background:#8B5A44}
+.sc{display:grid;grid-template-columns:4.2em auto 14px;align-items:center;gap:8px;font-size:12px;white-space:nowrap;color:var(--ink2);line-height:1.9}
+.sc b{color:var(--ink);font-size:12px}
+.bk td,.bk th{font-size:13px}
+.bk .t{font-size:15px;font-weight:700;color:var(--brown);text-decoration:none}
+.bk .t:hover{text-decoration:underline}
+.bk tr.m>*{background:#EFE4D3}.bk tr.s>*{background:#F7F0E5}
+details.how{margin-top:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:14px}
+details.how summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--ink2);list-style:none;display:flex;justify-content:space-between;gap:10px}
+details.how summary::-webkit-details-marker{display:none}
+details.how summary b::before{content:'＋';margin-right:10px;color:var(--mute)}
+details.how[open] summary b::before{content:'－'}
+details.how>div{padding:0 16px 14px}
+footer.foot{margin-top:40px;border-top:1px solid var(--line);padding-top:12px;padding-bottom:28px;font-size:12px;color:var(--mute);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}
+.fade{animation:fadeIn .2s ease-out}
+.pulse{display:inline-block;animation:pulse .35s ease-out}
+.spin{display:inline-block;width:13px;height:13px;border:2px solid #E2C9A6;border-top-color:var(--brown);border-radius:50%;animation:spin .8s linear infinite;flex:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:1100px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hero .art{display:none}}
+@media (max-width:980px){.hdr{grid-template-columns:1fr auto;padding:10px 20px}.steps{grid-column:1/-1;grid-row:2;justify-self:stretch}.step{min-width:0;flex:1 1 0}.wrap{padding:0 20px}}
+@media (max-width:760px){.grid2,.hero,.pick{grid-template-columns:1fr}.hero h1{font-size:25px}.route{grid-template-columns:1fr}.route i{transform:rotate(90deg);justify-self:center}.tl button{grid-template-columns:90px minmax(0,1fr)}.tl button>span:last-child{grid-column:2}.pagehead h1{font-size:26px}.step{font-size:13.5px;gap:5px;padding:0 6px}.step .n{width:20px;height:20px;font-size:12px}.logo b{font-size:20px}.logo svg{width:32px;height:32px}.hbtns .btn{min-width:0!important;padding:0 12px;font-size:14px;min-height:40px}.hdr{gap:10px;padding:10px 16px}.hero{padding:18px}.hero .txt{padding-left:12px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const TABF = 'https://www.tabf.org.tw/License.aspx';
+const CERTS = {
+  ethics: { name: '金融市場常識與職業道德', org: '台灣金融研訓院、保發中心、產險公會、壽險公會、證基會聯合辦理', fee: 300, feeShort: 'NT$300', next: '研訓院 2027/1/27 筆試', url: TABF, urlName: '研訓院',
+    fields: [['報名費', '2027 年起 NT$300（研訓院、壽險公會、產險公會、證基會已公告）；保發中心依公告'], ['測驗方式', '100 題單選，60 分鐘，答錯不倒扣'], ['合格標準', '70 分（含）以上，合格成績保留 5 年'], ['用途', '信託業業務人員、人身保險業務員、證券商業務員等 13 類資格的共同科目']],
+    period: '2027 年', steps: [['研訓院 1 月筆試', '2027/1/27（三）晚上，台北、台中、高雄'], ['報名期間', '2026/12/24 – 2027/1/13'], ['之後的場次', '研訓院每月一次，前一個月公告並開放報名'], ['2027 年起', '報名費 NT$300；更新版題庫自 2027/1/1 起適用']],
+    ch: [['台灣金融研訓院', '筆試', 'NT$300', '每月筆試，平日晚上，台北、台中、高雄；2027/1/27 場次報名 12/24–1/13', '想單獨考、選擇最多'], ['壽險公會', '筆試', 'NT$300', '報名人身保險業務員時一起加考（2027 年每週六）', '壽險、銀行保險新人'], ['產險公會', '筆試', 'NT$300', '和財產保險業務員測驗一起報名（2027 年度簡章）', '產險新人'], ['保發中心', '筆試', '依保發中心公告', '個人網路報名；2027 年場次尚未公告', '可在其他資格測驗前、後或同一天考'], ['證基會', '筆試', 'NT$300', '2027/1/25 – 2/26 共 20 場，台北平日晚間為主，另有台中、高雄', '同時要考證券、期貨證照的人']],
+    note: '題庫公開在證基會網站，可免費下載練習；2027 年起適用更新版題庫。' },
+  trust: { name: '信託業業務人員信託業務專業測驗', org: '台灣金融研訓院（信託公會委託辦理）', fee: 565, feeShort: 'NT$565', next: '第 64 期：2027/4/11', url: TABF, urlName: '研訓院', books: true,
+    fields: [['報名費', '筆試 NT$565；電腦應試 NT$1,015（2026 年簡章，2027 年請以研訓院簡章為準）'], ['報考資格', '高中職以上畢業；大學、專科在學或休學可依簡章視同高中畢業'], ['考試科目', '信託法規 50 題（60 分鐘）、信託實務 80 題（90 分鐘）'], ['合格標準', '兩科合計 140 分，且任一科不低於 60 分'], ['另須具備', '共同科目「金融市場常識與職業道德」合格']],
+    period: '第 64 期（2027）', steps: [['報名期間', '2027/2/23 – 3/22'], ['測驗日期', '2027/4/11（日）'], ['下一期', '第 65 期 2027/10/16（六），報名 8/24 – 9/20']],
+    ch: [['台灣金融研訓院', '筆試', 'NT$565', '2027 年 4/11（第 64 期）、10/16（第 65 期）', '考後公布試題與解答'], ['台灣金融研訓院', '電腦應試', 'NT$1,015', '每月分場，台北、台中、高雄；目前已排到 2027/2', '時間彈性']],
+    note: '2027 年筆試共兩次（4/11、10/16），另有電腦應試。' },
+  life: { name: '人身保險業務員資格測驗', org: '壽險公會', fee: 600, feeShort: 'NT$600', next: '2027 年每週六（第一場 1/9）', url: 'https://www.lia-roc.org.tw', urlName: '壽險公會',
+    fields: [['報名費', '專業科目 NT$600；共同科目（金融市場常識與職業道德）NT$300'], ['報考資格', '成年，高中職以上畢業或同等學歷'], ['考試科目', '保險實務 50 題（60 分鐘）、保險法規 100 題（80 分鐘）'], ['合格標準', '兩科合計 140 分，且任一科不低於 60 分'], ['報名管道', '銀行新人經所屬公司或保代、保經公會彙整報名；另有個人報名管道與研訓院電腦應試']],
+    period: '2027 年度', steps: [['測驗日', '2027 年每週六，共 43 場（1/9 – 12/18）'], ['報名截止', '約測驗日前 11 天（例：1/9 場次 2026/12/29 截止），由報名單位向壽險公會辦理'], ['成績複查', '依各場次公告（例：1/9 場次複查至 1/29）']],
+    ch: [['壽險公會（經所屬公司）', '筆試', '專業科目 NT$600', '2027 年每週六共 43 場，台北、新竹、台中、嘉義、台南、高雄等考區', '已到職的新人'], ['壽險公會（個人報名）', '筆試', '見個人報名簡章', '2027 年個人報名場次尚未公告；測驗日前 2 個月開放、前 1 個月截止', '還沒進公司的人'], ['保代公會', '筆試', '專業科目 NT$650（含手續費）', '由保代公會代辦，不受理個人報名', ''], ['台灣金融研訓院', '電腦應試', 'NT$1,020', '每月分場；目前已排到 2027/3', '時間彈性']],
+    note: '報名專業科目時可加考共同科目「金融市場常識與職業道德」（NT$300）。' },
+  invest: { name: '投資型保險商品業務員', org: '保險事業發展中心（保發中心）', fee: 750, feeShort: 'NT$750', next: '2027/1/10（報名已截止）', tag: '需先考過人身保險業務員', url: 'https://www.tii.org.tw', urlName: '保發中心',
+    fields: [['報名費', '第一類組 NT$750；第二類組 NT$450（2027 年場次；另具證券商業務員、投信投顧業務員等資格者可報第二類組）'], ['報考資格', '報名截止日前已通過人身保險業務員資格測驗'], ['考試科目', '第一節「投資型保險商品概要、金融體系概述」50 題（50 分鐘）；第二節「投資學概要、債券與證券之評價分析、投資組合管理」100 題（100 分鐘）；第二類組只考第一節'], ['合格標準', '第一類組兩節合計 140 分且任一節不低於 60 分；第二類組 70 分'], ['測驗方式', '紙筆測驗，台北、台中、高雄']],
+    period: '2027 年第 1 場', steps: [['① 先考', '人身保險業務員資格測驗'], ['② 報名', '2027/1/10 場次：個人報名 2026/12/10 – 12/18 中午；團體報名 12/14 – 12/21'], ['③ 測驗', '2027/1/10（日），台北、台中、高雄'], ['之後的場次', '依保發中心「知識商城」公告']],
+    ch: [['保發中心（個人）', '紙筆測驗', '第一類組 NT$750', '網路報名，只收信用卡；2027/1/10 場次已截止', ''], ['保發中心（團體）', '紙筆測驗', '第一類組 NT$750', '由所屬公司彙整報名', '已到職的人'], ['保代公會', '紙筆測驗', '第一類組 NT$750＋代辦手續費', '由保代公會代辦報名', '']],
+    note: '有先後順序：沒有先考過人身保險業務員就不能報名。2027 年起報名費調為第一類組 NT$750、第二類組 NT$450。' },
+  fp: { name: '理財規劃人員專業能力測驗', org: '台灣金融研訓院', fee: 585, feeShort: 'NT$585', next: '第 50 屆：2027/3/14', url: TABF, urlName: '研訓院',
+    fields: [['報名費', '筆試 NT$585；電腦應試 NT$1,035（2026 年簡章，2027 年請以研訓院簡章為準）'], ['報考資格', '金融相關從業人員、大專院校師生，或對金融理財有興趣者']],
+    period: '第 50 屆（2027）', steps: [['報名期間', '2027/1/19 – 2/22'], ['測驗日期', '2027/3/14（日）'], ['下一屆', '第 51 屆 2027/11/20（六），報名 10/5 – 11/1']],
+    ch: [['台灣金融研訓院', '筆試', 'NT$585', '2027 年 3/14（第 50 屆）、11/20（第 51 屆）', ''], ['台灣金融研訓院', '電腦應試', 'NT$1,035', '每月分場；目前已排到 2027/2', '時間彈性']],
+    note: '2027 年筆試共兩次（3/14、11/20），另有電腦應試。' },
+  sec: { name: '證券商業務員', org: '證基會', fee: 730, feeShort: 'NT$730', next: '2027/1/11 電腦應試', url: 'https://www.sfi.org.tw/Testing', urlName: '證基會',
+    fields: [['報名費', '筆試 NT$730；電腦應試 NT$1,130'], ['報考資格', '高中職以上畢業，或普考以上考試及格'], ['考試科目', '證券交易相關法規與實務（60 分鐘）、證券投資與財務分析（90 分鐘）'], ['合格標準', '兩科合計 140 分，且任一科不低於 50 分']],
+    period: '2027 年 1–2 月電腦應試', steps: [['電腦應試', '2027/1/11 – 2/20 共 25 場，台北、台南'], ['報名方式', '證基會報名系統網路報名，名額有限'], ['2027 年筆試', '依證基會公告（這次報名系統尚未列出）']],
+    ch: [['證基會', '筆試', 'NT$730', '一年多次；2027 年筆試時程依證基會公告', ''], ['證基會', '電腦應試', 'NT$1,130', '2027/1/11 – 2/20 共 25 場（台北、台南）', '時間彈性']],
+    note: '電腦應試逐月開放、名額有限；筆試一年舉辦多次，2027 年時程請以證基會公告為準。' },
+  credit: { name: '初階授信人員專業能力測驗', org: '台灣金融研訓院', fee: 585, feeShort: 'NT$585', next: '第 49 屆：2027/3/14', url: TABF, urlName: '研訓院',
+    fields: [['報名費', '筆試 NT$585；電腦應試 NT$1,035（2026 年簡章，2027 年請以研訓院簡章為準）'], ['報考資格', '不限'], ['考試科目', '授信法規 50 題（60 分鐘）、授信實務 80 題（90 分鐘）'], ['合格標準', '每科成績均達 70 分']],
+    period: '第 49 屆（2027）', steps: [['報名期間', '2027/1/19 – 2/22'], ['測驗日期', '2027/3/14（日）'], ['下一屆', '第 50 屆 2027/10/16（六），報名 8/24 – 9/20']], ch: [['台灣金融研訓院', '筆試', 'NT$585', '2027 年 3/14（第 49 屆）、10/16（第 50 屆）', ''], ['台灣金融研訓院', '電腦應試', 'NT$1,035', '每月分場；目前已排到 2027/2', '時間彈性']],
+    note: '2027 年筆試共兩次（3/14、10/16），另有電腦應試。' },
+  risk: { name: '風險管理基本能力測驗', org: '台灣金融研訓院', fee: 550, feeShort: 'NT$550', next: '第 24 屆：2027/4/11', url: TABF, urlName: '研訓院',
+    fields: [['報名費', '筆試 NT$550；電腦應試 NT$900（2026 年簡章，2027 年請以研訓院簡章為準）'], ['報考資格', '不限'], ['合格標準', '70 分以上']], period: '第 24 屆（2027）', steps: [['報名期間', '2027/2/23 – 3/22'], ['測驗日期', '2027/4/11（日）'], ['下一屆', '第 25 屆 2027/11/20（六），報名 10/5 – 11/1']], ch: [['台灣金融研訓院', '筆試', 'NT$550', '2027 年 4/11（第 24 屆）、11/20（第 25 屆）', ''], ['台灣金融研訓院', '電腦應試', 'NT$900', '每月分場；目前已排到 2027/2', '時間彈性']],
+    note: '2027 年筆試共兩次（4/11、11/20），另有電腦應試。' },
+  fx: { name: '初階外匯人員專業能力測驗', org: '台灣金融研訓院', fee: 585, feeShort: 'NT$585', next: '第 49 屆：2027/4/11', url: TABF, urlName: '研訓院',
+    fields: [['報名費', '筆試 NT$585；電腦應試 NT$1,035（2026 年簡章，2027 年請以研訓院簡章為準）'], ['報考資格', '不限'], ['考試科目', '國外匯兌業務 50 題（60 分鐘）、進出口外匯業務 80 題（90 分鐘）'], ['合格標準', '每科成績均達 70 分']],
+    period: '第 49 屆（2027）', steps: [['報名期間', '2027/2/23 – 3/22'], ['測驗日期', '2027/4/11（日）'], ['下一屆', '第 50 屆 2027/11/20（六），報名 10/5 – 11/1']], ch: [['台灣金融研訓院', '筆試', 'NT$585', '2027 年 4/11（第 49 屆）、11/20（第 50 屆）', '考後公布試題與解答'], ['台灣金融研訓院', '電腦應試', 'NT$1,035', '每月分場；目前已排到 2027/2', '時間彈性']],
+    note: '2027 年筆試共兩次（4/11、11/20），考後公布試題與解答；另有電腦應試。' },
+  aml: { name: '防制洗錢與打擊資恐專業人員測驗', org: '台灣金融研訓院等單位辦理', fee: 800, feeShort: 'NT$800', next: '2027 第 1 次：4/11', url: TABF, urlName: '研訓院',
+    fields: [['報名費', '筆試 NT$800（研訓院 2026 年簡章，2027 年請以簡章為準）'], ['測驗方式', '研訓院僅辦理筆試'], ['合格標準', '70 分以上']], period: '2027 年第 1 次', steps: [['報名期間', '2027/2/23 – 3/22'], ['測驗日期', '2027/4/11（日）']], ch: [['台灣金融研訓院', '筆試', 'NT$800', '2027 年第 1 次 4/11（報名 2/23–3/22）', ''], ['證基會', '筆試', '見證基會簡章', '這次報名系統沒有開放中的場次，依證基會公告', '']],
+    note: '研訓院 2027 年目前公告第 1 次（4/11）；其他場次依各辦理單位公告。' },
+  prop: { name: '財產保險業務員資格測驗', org: '產險公會', fee: 600, feeShort: 'NT$600', next: '2027 假日測驗第一場：1/16–17', url: 'https://www.nlia.org.tw', urlName: '產險公會',
+    fields: [['報名費', '專業科目 NT$600；共同科目 NT$300（2027 年度簡章；經保代公會報名另收手續費）'], ['考試科目', '財產保險法規 50 題（50 分鐘）、財產保險實務 100 題（80 分鐘）'], ['合格標準', '兩科合計 140 分，且任一科不低於 60 分'], ['可招攬險種', '財產保險、傷害險、健康險'], ['報名管道', '產險公會筆試須經所屬公司或保代、保經公會等單位報名，不受理個人報名；另有研訓院電腦應試（可個人報名）']],
+    period: '2027 年度簡章', steps: [['假日測驗', '每月一次，共 12 場（1/16–17 起），台北、台中、高雄等考區'], ['平日測驗', '每月一次，共 12 場（1/18 起），只在台北、台中、高雄，單一考區滿 50 人才開辦'], ['報名', '約測驗日前 2 週，由所屬公司彙整報名']], ch: [['產險公會（經所屬公司）', '筆試', '專業科目 NT$600', '2027 年假日、平日測驗各 12 場', '已到職的新人'], ['保代公會', '筆試', '專業科目 NT$650（含手續費）', '由保代公會代辦，不受理個人報名', ''], ['台灣金融研訓院', '電腦應試', 'NT$1,020', '個人上網報名；每月分場，目前已排到 2027/3', '時間彈性']],
+    note: '另需共同科目「金融市場常識與職業道德」合格（70 分以上，NT$300）。' },
+  senior: { name: '證券商高級業務員', org: '證基會', fee: 730, feeShort: 'NT$730', next: '2027/1/10 電腦應試', url: 'https://www.sfi.org.tw/Testing', urlName: '證基會',
+    fields: [['報名費', '筆試 NT$730；電腦應試 NT$1,130'], ['報考資格', '大學以上畢業、高考或相當高考以上特考及格，或已取得證券商業務員等資格'], ['考試科目', '證券交易相關法規與實務、投資學、財務分析'], ['合格標準', '三科合計 210 分，且任一科不低於 50 分']],
+    period: '2027 年 1–2 月電腦應試', steps: [['電腦應試', '2027/1/10 – 2/25 共 25 場，台北、台中、新竹、嘉義、台南、高雄'], ['報名方式', '證基會網站網路報名，資料全面線上上傳'], ['2027 年筆試', '依證基會公告（這次報名系統尚未列出）']], ch: [['證基會', '筆試', 'NT$730', '一年多次；2027 年筆試時程依證基會公告', ''], ['證基會', '電腦應試', 'NT$1,130', '2027/1/10 – 2/25 共 25 場（台北、台中、新竹、嘉義、台南、高雄）', '時間彈性']],
+    note: '電腦應試逐月開放、名額有限；筆試一年舉辦多次，2027 年時程請以證基會公告為準。' },
+  fut: { name: '期貨商業務員', org: '證基會（期貨公會委託）', fee: 730, feeShort: 'NT$730', next: '2027/1/11 電腦應試', url: 'https://www.sfi.org.tw/Testing', urlName: '證基會',
+    fields: [['報名費', '筆試 NT$730；電腦應試 NT$1,130'], ['報考資格', '高中職以上畢業，或普考以上考試及格'], ['合格標準', '兩科合計 140 分，且任一科不低於 60 分']],
+    period: '2027 年 1–2 月電腦應試', steps: [['電腦應試', '2027/1/11 – 2/19 共 25 場，台北、台中、台南、高雄'], ['報名方式', '證基會報名系統網路報名，名額有限'], ['2027 年筆試', '依證基會公告；和證券商業務員同一份簡章、同一天考']], ch: [['證基會', '筆試', 'NT$730', '一年多次；2027 年筆試時程依證基會公告', '和證券商業務員同一天'], ['證基會', '電腦應試', 'NT$1,130', '2027/1/11 – 2/19 共 25 場（台北、台中、台南、高雄）', '時間彈性']],
+    note: '電腦應試逐月開放、名額有限；筆試和證券商業務員同一份簡章、同一天考，2027 年時程請以證基會公告為準。' }
+};
+const JOBS = {
+  planner: { ind: 'bank', label: '理財專員（財富管理部）', name: '理財專員', dept: '銀行業 › 財富管理部', desc: '了解客戶的財務狀況與目標，推薦基金、保險、信託等理財商品，並定期追蹤客戶資產配置。', must: ['ethics', 'trust', 'life', 'invest'], plus: ['fp', 'sec'], route: true, order: ['金融市場常識與職業道德', '信託業務專業測驗', '人身保險業務員', '投資型保險商品業務員（要先考過人身保險）'] },
+  credit: { ind: 'bank', label: '授信人員（放款部門）', name: '授信人員', dept: '銀行業 › 授信／放款部門', desc: '審核企業或個人的貸款申請，評估還款能力與擔保品，並追蹤貸後狀況。', must: ['credit'], plus: ['risk'], order: ['初階授信人員', '風險管理基本能力測驗'] },
+  fx: { ind: 'bank', label: '外匯人員（國外部）', name: '外匯人員', dept: '銀行業 › 國外部', desc: '辦理匯出入匯款、進出口押匯、外幣存款等外匯業務。', must: ['fx'], plus: ['risk'], order: ['初階外匯人員', '風險管理基本能力測驗'] },
+  aml: { ind: 'bank', label: '法遵／洗錢防制人員', name: '法遵／洗錢防制人員', dept: '銀行業 › 法令遵循部', desc: '檢視交易與客戶資料，辨識可疑交易，確保業務符合洗錢防制與法規要求。', must: ['aml'], plus: ['risk'], order: ['防制洗錢與打擊資恐專業人員', '風險管理基本能力測驗'] },
+  life_agent: { ind: 'ins', label: '壽險業務員', name: '壽險業務員', dept: '保險業 › 人壽保險公司', desc: '向客戶說明壽險、醫療險等人身保險商品，協助規劃保障並辦理投保與後續服務。', must: ['ethics', 'life'], plus: ['invest'], order: ['金融市場常識與職業道德', '人身保險業務員', '投資型保險商品業務員（要先考過人身保險）'] },
+  prop_agent: { ind: 'ins', label: '產險業務員', name: '產險業務員', dept: '保險業 › 產物保險公司', desc: '推廣汽車險、火險、責任險、傷害險等產物保險商品，協助客戶投保與理賠聯繫。', must: ['ethics', 'prop'], plus: [], order: ['金融市場常識與職業道德', '財產保險業務員'] },
+  broker: { ind: 'sec', label: '證券營業員（經紀業務）', name: '證券營業員', dept: '證券期貨業 › 證券商經紀部', desc: '接受客戶委託買賣股票等有價證券，提供開戶與交易服務。', must: ['ethics', 'sec'], plus: ['senior', 'fut'], order: ['金融市場常識與職業道德', '證券商業務員', '證券商高級業務員'] },
+  futures: { ind: 'sec', label: '期貨營業員', name: '期貨營業員', dept: '證券期貨業 › 期貨商', desc: '接受客戶委託買賣期貨與選擇權，說明交易規則與風險。', must: ['ethics', 'fut'], plus: ['sec'], order: ['金融市場常識與職業道德', '期貨商業務員'] }
+};
+const IND_FIRST = { bank: 'planner', ins: 'life_agent', sec: 'broker' };
+// ======================================================================
+// 以下為網站程式
+// ======================================================================
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const S = { screen: 'home', jobId: 'planner', certId: 'trust', picked: {},
+  level: 'zero', time: 'long', style: 'full', showAll: false, panel: false, cmp: false };
+let LIVE = { generated_at: null, sessions: [], log: [], books: [] };
+// MODE：server = 用 server.py 開啟（可更新）；static = 公開網站（只讀，資料由組員電腦上傳）；none = 直接開檔案
+let STATUS = null, SERVER = true, MODE = 'server', pollTimer = null;
+const PREVIEW_NOTE = '';
+const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);   // 台灣日期
+
+const ORG_SHORT = { '台灣金融研訓院': '研訓院', '保險事業發展中心': '保發中心', '證券暨期貨市場發展基金會': '證基會',
+  '中華民國人壽保險商業同業公會': '壽險公會', '中華民國產物保險商業同業公會': '產險公會' };
+const liveFor = id => LIVE.sessions.filter(r => r.project_id === id && (r.date || '') >= today)
+  .sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+const booksFor = id => (LIVE.books || []).filter(b => b.project_id === id);
+const fmtTime = t => t ? t.replace('T', ' ').slice(0, 16) : '';
+const fmtShort = t => t ? fmtTime(t).slice(5).replace('-', '/') : '';
+const fmtDate = d => d ? d.replace(/-/g, '/') : '';
+// 下載：本機版走 server.py；公開版直接下載上傳的 Excel 檔
+const DL = { all: ['/api/download', 'data/kaozhao_exams.xlsx', '考照通_全部管道考照資料.xlsx'],
+  books: ['/api/download?file=books', 'data/kaozhao_books.xlsx', '考照通_參考書資料.xlsx'],
+  rated: ['/api/download?file=rated', 'data/kaozhao_rated.xlsx', '考照通_參考書評分.xlsx'] };
+const dlAttr = k => MODE === 'static' ? `href="${DL[k][1]}" download="${DL[k][2]}"` : `href="${DL[k][0]}"`;
+
+function set(p) { Object.assign(S, p); render(); }
+function go(screen, id) {
+  if (screen === 'cert') Object.assign(S, id ? { certId: id, browsing: true, showAll: false } : { browsing: false });
+  if (STATUS && !STATUS.running && STATUS.finished_at) S.panel = false;   // 更新完成後換頁就收起完成訊息
+  S.screen = screen; render(); window.scrollTo(0, 0);
+}
+
+// 書店自訂字型的私用區字元（例如 \uF6F4二版\uF6F5）在一般字型會變成方框：換成【】或刪掉
+const fixPUA = s => typeof s === 'string' ? s.replace(/\uF6F4/g, '【').replace(/\uF6F5/g, '】').replace(/[\uE000-\uF8FF]/g, '') : s;
+function fixText(d) { (d.books || []).forEach(b => { b.title = fixPUA(b.title); }); return d; }
+
+// ---------------------------------------------------------------- 更新資料
+async function loadLive() {
+  try {
+    const r = await fetch('/api/data', { cache: 'no-store' });
+    if (!r.ok || !(r.headers.get('content-type') || '').includes('json')) throw new Error(r.status);
+    LIVE = fixText(await r.json()); SERVER = true; MODE = 'server';
+  } catch (e) {
+    try {                                                       // 公開網站：讀組員電腦上傳的資料
+      const r = await fetch('data/merged.json', { cache: 'no-store' });
+      if (!r.ok) throw new Error(r.status);
+      LIVE = fixText(await r.json()); MODE = 'static'; SERVER = false;
+    } catch (e2) { MODE = 'none'; SERVER = false; }
+  }
+  render();
+}
+async function pollStatus() {
+  if (MODE === 'static') return;
+  try {
+    const r = await fetch('/api/status', { cache: 'no-store' });
+    STATUS = await r.json(); SERVER = true;
+  } catch (e) { SERVER = false; STATUS = null; }
+  if (STATUS && STATUS.running && !S.waitingFinish) {           // 自動更新開始了（不是按按鈕）
+    S.waitingFinish = true; S.panel = true;
+  }
+  renderHeader();
+  clearTimeout(pollTimer);
+  if (STATUS && STATUS.running) pollTimer = setTimeout(pollStatus, 1500);
+  else {
+    // 有一次新的更新完成了（手動，或兩次檢查之間做完的自動更新）→ 重新載入資料
+    if (STATUS && STATUS.finished_at && STATUS.finished_at !== S.seenFinish) {
+      S.seenFinish = STATUS.finished_at;
+      const newer = !LIVE.generated_at || fmtTime(LIVE.generated_at) < fmtTime(STATUS.finished_at);
+      if (S.waitingFinish || newer) { if (!S.waitingFinish) S.panel = true; S.waitingFinish = false; loadLive(); }
+    }
+    if (SERVER) pollTimer = setTimeout(pollStatus, 30000);        // 平時每 30 秒看一次有沒有自動更新
+  }
+}
+async function startUpdate() {
+  S.panel = true;
+  try {
+    const r = await fetch('/api/update', { method: 'POST' });
+    if (r.status === 409) { /* 已在更新中 */ }
+    S.waitingFinish = true; SERVER = true;
+  } catch (e) { SERVER = false; }
+  pollStatus();
+}
+async function init() { await loadLive(); pollStatus(); }
+
+// ---------------------------------------------------------------- 畫面片段
+const togBtn = (id, big) => { const on = !!S.picked[id];
+  return `<button type="button" class="btn ${on ? 'on' : 'o'}${big ? ' big' : ''}" data-act="toggle" data-id="${id}" aria-pressed="${on}">${on ? '✓ 已加入' : '＋ 加入清單'}</button>`; };
+const BOOK_ICON = `<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#86503D"/><path d="M8 12.5c3.8-1.4 8-1.2 12 1.2 4-2.4 8.2-2.6 12-1.2v15c-3.8-1.3-8-1.1-12 1.2-4-2.3-8.2-2.5-12-1.2z" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linejoin="round"/><path d="M20 13.7v15M11.5 16.5c2.2-.5 4.4-.3 6 .5M11.5 20c2.2-.5 4.4-.3 6 .5M22.5 17c1.6-.8 3.8-1 6-.5M22.5 20.5c1.6-.8 3.8-1 6-.5" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/></svg>`;
+const OPEN_BOOK = `<svg class="art" viewBox="0 0 200 110" width="200" height="110" aria-hidden="true" fill="none" stroke="#9C7A60" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M100 34c-22-12-56-14-88-6v66c32-8 66-6 88 8z"/><path d="M100 34c22-12 56-14 88-6v66c-32-8-66-6-88 8z"/><path d="M100 34v68"/>
+  <path d="M8 34v64c34-8 68-6 92 9 24-15 58-17 92-9V34" stroke-width="1.2"/>
+  <path d="M24 44c22-4 46-2 64 6M24 56c22-4 46-2 64 6M24 68c22-4 46-2 64 6M24 80c22-4 46-2 64 6" stroke-width="1" opacity=".75"/>
+  <path d="M112 50c18-8 42-10 64-6M112 62c18-8 42-10 64-6M112 74c18-8 42-10 64-6M112 86c18-8 42-10 64-6" stroke-width="1" opacity=".75"/>
+  <path d="M132 28V2h10v30l-5-5-5 5" stroke-width="1.3"/></svg>`;
+
+function header() {
+  const running = STATUS && STATUS.running;
+  const n = pickedIds().length;
+  const steps = [['1', '選職位', 'home', ''], ['2', '看證照', 'cert', n ? `<span class="cnt">${n}</span>` : ''], ['3', '挑參考書', 'books', '']];
+  const canUpdate = MODE === 'server';
+  return `<header><div class="hdr">
+      <button type="button" class="logo" data-act="go" data-scr="home">${BOOK_ICON}<b>金融考照通</b></button>
+      <nav class="steps" aria-label="流程步驟">${steps.map(([k, l, scr, extra]) => `<button type="button" class="step" data-act="go" data-scr="${scr}" aria-current="${S.screen === scr ? 'step' : 'false'}"><span class="n">${k}</span>${l}${extra}</button>`).join('')}</nav>
+      <div class="hbtns">
+        ${canUpdate || PREVIEW_NOTE ? `<button type="button" class="btn" data-act="update" ${running || (!SERVER && !PREVIEW_NOTE) ? 'disabled' : ''} style="min-width:134px">${running ? '<span class="spin" style="border-color:#C79C84;border-top-color:#FFFFFF"></span> 更新中…' : '更新資料'}</button>` : ''}
+        ${LIVE.generated_at ? `<button type="button" class="btn o" data-act="dl" aria-expanded="${!!S.dl}" style="min-width:150px">下載 Excel ↓</button>
+          ${S.dl ? `<div class="menu fade">
+            <a ${dlAttr('all')} data-act="dlpick" data-file="all"><strong>考照資料</strong><span>五個管道的場次與證照介紹</span></a>
+            <a ${dlAttr('books')} data-act="dlpick" data-file="books"><strong>參考書資料</strong><span>8 個管道抓到的書目、出版日期與價格</span></a>
+            <a ${dlAttr('rated')} data-act="dlpick" data-file="rated"><strong>參考書評分</strong><span>書型、屬性分數與各證照推薦</span></a></div>` : ''}` : ''}
+      </div></div></header>${strip()}`;
+}
+
+function strip() {
+  // 頁首下方的狀態列：左邊是目前狀態（更新中、更新完畢…），右邊是資料抓取時間
+  const right = LIVE.generated_at ? `<span>最新抓取 ${esc(fmtShort(LIVE.generated_at))}${LIVE.trigger === 'auto' ? '（自動）' : ''}${STATUS && STATUS.auto && STATUS.auto.enabled && STATUS.auto.next ? `　•　下次自動更新 ${esc(fmtShort(STATUS.auto.next))}` : ''}</span>`
+    : `<span>${MODE === 'server' && STATUS && STATUS.auto && STATUS.auto.enabled ? '尚未抓取資料，馬上自動更新' : '尚未抓取資料'}</span>`;
+  let left;
+  if (STATUS && STATUS.running) left = `<span class="row"><span class="spin"></span><b>${STATUS.trigger === 'auto' ? '正在自動更新資料，請稍候…' : '正在更新資料，請稍候…'}</b></span>`;
+  else if (S.panel && STATUS && STATUS.finished_at) {
+    const m = STATUS.merge || {}, fails = (STATUS.steps || []).filter(x => x.state === 'error').map(x => ORG_SHORT[x.org] || x.org)
+      .concat((STATUS.steps || []).filter(x => x.state === 'partial').map(x => x.bad || '部分參考書管道'));
+    left = m.state !== 'ok' ? `<span class="row err"><span class="dot"></span><b>更新沒有完成</b>${esc(m.message || '')}<button type="button" class="x" data-act="panel" aria-label="關閉">×</button></span>`
+      : `<span class="row ok"><span class="dot"></span><b>✓ ${STATUS.trigger === 'auto' ? '已自動更新完畢' : '更新完畢'}</b>場次 ${m.sessions ?? ''}・參考書 ${m.books ?? ''} 本${fails.length ? `　<span style="color:#8A5A1A">${esc(fails.join('、'))} 這次沒抓到，沿用上次的資料</span>` : ''}${STATUS.offline_test && !PREVIEW_NOTE ? '　（離線測試資料）' : ''}<button type="button" class="x" data-act="panel" aria-label="關閉">×</button></span>`;
+  } else if (PREVIEW_NOTE) left = `<span class="row"><span class="dot"></span><b>預覽模式</b>${esc(PREVIEW_NOTE)}</span>`;
+  else if (MODE === 'static') left = `<span class="row"><span class="dot"></span><b>公開版</b>資料由組員電腦每天自動抓取後上傳；報名前請以各主辦單位官網為準。</span>`;
+  else if (!SERVER) left = `<span class="row err"><span class="dot"></span><b>無法更新</b>目前不是用 server.py 開啟網站。請在終端機執行 python server.py，再用它開啟的網址瀏覽。</span>`;
+  else left = `<span class="row"><span class="dot"></span><b>資料來源</b>5 個主辦單位與 8 個參考書管道；報名前請以官網為準。</span>`;
+  return `<div class="strip"><div class="wrap">${left}${right}</div></div>`;
+}
+
+const feeCell = r => {
+  const a = r.fee_min, b = r.fee_max;
+  if (a != null && b != null) return `<strong>NT$${Number(a).toLocaleString()}${b !== a ? '–' + Number(b).toLocaleString() : ''}</strong>` +
+    (r.fee_text ? `<div class="mute" style="font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:200px">${esc(r.fee_text)}</div>` : '');
+  return r.fee_text ? `<span style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:200px">${esc(r.fee_text)}</span>` : '—';
+};
+
+function liveSection(id) {
+  const rows = liveFor(id);
+  const emptyBox = (title, msg, btn) => `<div class="empty"><div class="ic"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2"/><path d="M2.5 8.5h15M6.5 2v4M13.5 2v4"/></svg></div>
+      <p class="serif" style="font-size:19px;font-weight:700">${title}</p><p class="mute" style="font-size:14px;margin:2px 0 10px">${msg}</p>${btn && MODE === 'server' ? `<button type="button" class="btn o sm" data-act="update" style="min-width:126px" ${STATUS && STATUS.running ? 'disabled' : ''}>更新資料</button>` : ''}</div>`;
+  const head = `<div class="cardhead" style="margin-bottom:2px"><h2>最新場次</h2>${LIVE.generated_at ? `<span class="mute" style="font-size:13px">抓取時間 ${esc(fmtTime(LIVE.generated_at).replace(/-/g, '/'))}</span>` : ''}</div>
+    <p class="mute" style="font-size:14px;margin-bottom:14px">由各辦理單位網站自動抓取，報名前請至官網確認。</p>`;
+  if (!LIVE.generated_at) return `<section class="card">${head}${emptyBox('還沒有抓取資料', MODE === 'server' ? '按「更新資料」，就會從 5 個主辦單位抓最新場次。' : '用 server.py 開啟網站後，才能抓取最新場次。', true)}</section>`;
+  if (!rows.length) return `<section class="card">${head}${emptyBox('目前沒有最新場次', '今天以後共 0 場，可能尚未公告，或本次管道更新失敗。', true)}</section>`;
+  const list = S.showAll ? rows : rows.slice(0, 10);
+  const body = list.map(r => `<tr>
+      <th scope="row">${esc(ORG_SHORT[r.org] || r.org)}${r.is_new ? ' <span class="pill p-amber">新</span>' : ''}</th>
+      <td>${esc(r.mode || '—')}</td>
+      <td style="white-space:nowrap">${esc(fmtDate(r.date))}${r.time ? '<br><span class="mute">' + esc(r.time) + '</span>' : ''}</td>
+      <td>${esc(r.area)}${r.place ? '<br><span class="mute">' + esc(r.place) + '</span>' : ''}</td>
+      <td style="white-space:nowrap">${r.reg_start || r.reg_end ? esc(fmtDate(r.reg_start || '') + ' – ' + fmtDate(r.reg_end || '')) : '—'}</td>
+      <td title="${esc(r.fee_text || '')}">${feeCell(r)}</td>
+      <td>${esc(r.status || '—')}${r.url ? `<br><a href="${esc(r.url)}" target="_blank" rel="noopener">官網 ↗</a>` : ''}</td></tr>`).join('');
+  return `<section class="card">${head}
+    <div class="scroll"><table class="tb" style="min-width:940px">
+      <thead><tr><th scope="col" style="width:12%">辦理單位</th><th scope="col" style="width:13%">方式</th><th scope="col" style="width:12%">測驗日期</th><th scope="col" style="width:17%">考區</th><th scope="col" style="width:17%">報名期間</th><th scope="col" style="width:17%">報名費</th><th scope="col" style="width:12%">狀態</th></tr></thead>
+      <tbody>${body}</tbody></table></div>
+    <div class="between" style="margin-top:12px"><span class="mute" style="font-size:13px">今天以後共 ${rows.length} 場</span>
+      ${rows.length > 10 ? `<button type="button" class="btn o sm" data-act="showAll">${S.showAll ? '只看前 10 場' : `顯示全部 ${rows.length} 場`}</button>` : ''}</div>
+  </section>`;
+}
+
+function cartHTML(pulse) {
+  const ids = pickedIds(), pk = ids.map(id => CERTS[id]);
+  const known = pk.filter(c => c.fee != null), total = known.reduce((a, c) => a + c.fee, 0), unknown = pk.length - known.length;
+  return `<div class="between" style="margin-bottom:4px"><h2 style="font-size:21px">我的考照清單</h2><span class="pill p-beige">${pk.length} 張</span></div>
+    <p class="mute" style="font-size:14px;margin-bottom:14px">按「＋ 加入清單」新增證照，費用將自動加總。</p>
+    ${pk.length ? `<div style="display:flex;flex-direction:column;gap:8px">
+      ${ids.map(id => `<div class="olist" style="display:block"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--line2);border-radius:6px;background:#FFFEFB">
+        <button type="button" data-act="go" data-scr="cert" data-id="${id}" style="border:0;background:none;padding:2px 0;text-align:left;color:var(--ink);font-size:15px;min-width:0">${esc(CERTS[id].name)}</button>
+        <span class="row" style="gap:8px;white-space:nowrap"><strong>${esc(CERTS[id].feeShort)}</strong><button type="button" data-act="toggle" data-id="${id}" aria-label="從清單移除${esc(CERTS[id].name)}" style="width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--mute);font-size:14px;line-height:1">×</button></span></div></div>`).join('')}
+      <div class="between" style="border-top:1px solid var(--line);margin-top:6px;padding-top:12px"><strong>報名費合計</strong><strong class="serif ${pulse ? 'pulse' : ''}" style="font-size:24px;color:var(--brown)">NT$${total.toLocaleString()}</strong></div>
+      ${unknown ? `<p style="font-size:13px;color:var(--amberT)">另有 ${unknown} 張費用尚未查到，未計入</p>` : ''}
+      <button type="button" class="btn o sm" data-act="clear" style="align-self:flex-start">清空清單</button></div>`
+      : `<div class="empty"><div class="ic">＋</div><p style="font-size:15px;font-weight:700">還沒有加入證照</p><p class="mute" style="font-size:13px">先從上方的證照開始選擇。</p></div>`}`;
+}
+
+function certCard(id) {
+  const c = CERTS[id], n = (c.ch || []).length, rows = liveFor(id), nx = rows[0];
+  const pending = !nx && /待確認|依.*公告/.test(c.next);
+  return `<div class="ccard">
+    <div style="display:flex;justify-content:space-between;gap:14px;align-items:flex-start">
+      <div style="min-width:0"><button type="button" class="nm" data-act="go" data-scr="cert" data-id="${id}">${esc(c.name)}</button>
+        <p class="mute" style="font-size:13px;margin-top:2px">${esc(c.org)}</p></div>
+      <div class="fee"><small>報名費</small><b>${esc(c.feeShort)}</b></div></div>
+    <p class="nx">${nx ? `下一場：${esc(fmtDate(nx.date))}（${esc(ORG_SHORT[nx.org] || nx.org)}）` : esc(pending ? c.next.replace(/(時程)?待確認/, '時程待確認') : (c.next.indexOf('：') >= 0 ? c.next : '下一場：' + c.next))}</p>
+    <div class="tags">${n ? `<span class="pill p-beige">${n} 個報考管道</span>` : ''}${rows.length ? `<span class="pill p-green">即時 ${rows.length} 場</span>` : ''}${pending ? '<span class="pill p-amber">時程待確認</span>' : ''}${c.tag ? `<span class="pill p-amber">${esc(c.tag)}</span>` : ''}</div>
+    <div class="acts"><button type="button" class="btn" data-act="go" data-scr="cert" data-id="${id}">看詳細 →</button>${togBtn(id)}</div></div>`;
+}
+
+function homeView() {
+  const job = JOBS[S.jobId], indId = job.ind;
+  const IND = { bank: '銀行業', ins: '保險業', sec: '證券期貨業' };
+  const order = job.order.map(o => { const m = o.match(/^(.*?)（(.+)）$/);
+    return m ? [m[1], m[2].replace('要先考過', '先通過')] : [o, '']; });
+  const extra = job.plus.length || job.route;
+  return `<main class="wrap">
+    <section class="hero">
+      <div class="txt"><p class="lead">銀行、保險、證券期貨｜一站式考照指南</p>
+        <h1><span>想進金融業？</span><br><span>找到你的職涯考照路線。</span></h1>
+        <p class="sub">選擇業別與職位，立即查看必備與加分證照。</p></div>
+      ${OPEN_BOOK}
+      <div class="pick">
+        <label>業別<select data-act="ind">${Object.keys(IND).map(v => `<option value="${v}" ${v === indId ? 'selected' : ''}>${IND[v]}</option>`).join('')}</select></label>
+        <label>職位（選擇後即更新）<select data-act="job">${Object.keys(JOBS).filter(k => JOBS[k].ind === indId).map(k => `<option value="${k}" ${k === S.jobId ? 'selected' : ''}>${esc(JOBS[k].label)}</option>`).join('')}</select></label>
+      </div>
+    </section>
+    <div class="jobhead"><div><p class="crumb">${job.dept.split(' › ').map(x => `<span>${esc(x)}</span>`).join('')}</p>
+        <h2>${esc(job.name)}</h2><p>${esc(job.desc)}</p></div>
+      <div class="tags"><span class="pill p-brown">${job.must.length} 張必備</span>${job.plus.length ? `<span class="pill p-amber">${job.plus.length} 張加分</span>` : ''}${job.route ? '<span class="pill p-green">1 條進階路線</span>' : ''}</div></div>
+    <section class="card" id="must">
+      <div class="cardhead"><div class="row"><span class="chip p-brown">必備</span><h2>必備證照</h2></div><span style="font-size:14px;color:var(--ink2)">${esc(job.mustTitle || '沒有就不能執業或辦理業務')}</span></div>
+      <div class="grid2">${job.must.map(certCard).join('')}</div></section>
+    ${extra ? `<div class="pagehead"><div><p class="crumb"><span>選職位</span><span>${esc(IND[indId])}</span><span>${esc(job.name)}</span></p>
+        <h1>延伸考照規劃</h1><p>依照職務需求與準備時間，選擇加分證照${job.route ? '和進階認證' : ''}。</p></div>
+      <button type="button" class="btn o" data-act="top" data-to="#must">回到必備證照 ↑</button></div>` : '<div style="height:16px"></div>'}
+    ${job.plus.length ? `<section class="card">
+      <div class="cardhead"><div class="row"><span class="chip p-amber">加分</span><h2>加分證照</h2></div><span style="font-size:14px;color:var(--ink2)">招考優先或升遷參考</span></div>
+      <div class="grid2">${job.plus.map(certCard).join('')}</div></section>` : ''}
+    ${job.route ? `<section class="card">
+      <div class="cardhead"><div class="row"><span class="chip p-green">進階</span><h2>國際理財規劃顧問 AFP／CFP 路線</h2></div><span style="font-size:14px;color:var(--ink2)">需完成認可課程</span></div>
+      <div class="route"><span>1　完成 FPAT 認可教育課程</span><i aria-hidden="true">→</i><span>2　報考 AFP／CFP 認證考試</span><i aria-hidden="true">→</i><span>3　取得認證</span></div>
+      <p style="margin-top:14px;font-size:14px;color:var(--ink2);line-height:1.8">每年 3 月、9 月各考一次。AFP 綜合科目 NT$6,000（尚無全職工作的在學學生減半為 NT$3,000）；CFP NT$8,000。AFP 須先取得至少五科課程結業或抵免證明；CFP 須具備 NM1–NM8 共 8 科課程證明並通過 AFP。</p></section>` : ''}
+    <div class="grid2" style="margin-top:16px;align-items:start">
+      <section class="card" id="cart">${cartHTML()}</section>
+      <section class="card"><h2 style="font-size:21px;margin-bottom:12px">建議考照順序</h2>
+        <ol class="olist">${order.map(([o, tag], i) => `<li><span class="num">${i + 1}</span><span style="flex:1 1 auto">${esc(o)}</span>${tag ? `<span class="pill p-amber">${esc(tag)}</span>` : ''}</li>`).join('')}</ol></section>
+    </div>
+    <p class="mute" style="margin-top:14px;font-size:12px">證照說明取自各主辦單位簡章與 2026/12/26 抓取的 2027 年場次；「下一場」與「即時場次」來自最新抓取的資料。職位與證照的對應為示意，報名前請以官方公告為準。</p>
+  </main>`;
+}
+
+const QUESTIONS = () => [['level', '你對這個領域的熟悉度？', [['zero', '零基礎'], ['some', '學過一些'], ['major', '本科系']]],
+  ['time', '距離考試還有多久？', [['long', '1 個月以上'], ['mid', '2–4 週'], ['short', '1 週內']]],
+  ['style', '你偏好哪種讀法？', [['full', '完整解說'], ['key', '重點整理'], ['drill', '大量刷題'], ['video', '一本搞定']]]]
+  .map(([key, title, list], i) => `<div class="q"><h3><span class="num">${i + 1}</span>${title}</h3><div class="opts">${list.map(([v, l]) =>
+    `<button type="button" class="opt" data-act="pick" data-key="${key}" data-val="${v}" aria-pressed="${S[key] === v}">${l}</button>`).join('')}</div></div>`).join('');
+
+// ======================================================================
+// 依屬性推薦：每本書的書型與 1–5 分屬性由參考書評價程式依書名、出版單位、出版日期判斷（不是內容品質評分），
+// 這裡依使用者 3 個答案加權，選出「最推薦」與「搭配」
+// ======================================================================
+const normTitle = t => String(t || '').replace(/[（(【\[].*?[）)】\]]/g, '').replace(/[\s《》「」：:－\-.、]/g, '');
+function dedupBooks(list) {
+  // 同一本書在多個管道出現（例如研訓院書店與三民）：留第一筆（官方管道在前），其他管道的價格列在「也在」
+  const out = [], seen = {};
+  list.forEach(b => { const k = b.project_id + '|' + normTitle(b.title);
+    if (seen[k]) { seen[k].also.push(b); return; }
+    const x = Object.assign({ also: [] }, b); seen[k] = x; out.push(x); });
+  return out;
+}
+const PREF_TXT = { level: { zero: '零基礎', some: '學過一些', major: '本科系' }, time: { long: '時間充裕', mid: '還有 2–4 週', short: '只剩 1 週內' },
+  style: { full: '想要完整解說', key: '想看重點整理', drill: '想大量刷題', video: '想用一本搞定' } };
+function bookScore(b) {
+  const v = k => (b[k] == null ? 2.5 : b[k]), full = b.btype === '官方教材' || b.btype === '講義';
+  let s = v('fresh') + v('auth') * 0.5 + (b.reader_rank == null ? 0 : b.reader_rank - 4);   // 讀者口碑：高於 4.0★ 加分
+  s += { zero: v('ent') * 2, some: v('ent') + v('drill') * 0.5, major: v('drill') * 1.5 + v('conc') * 0.5 }[S.level];
+  s += { long: full ? 3 : 0, mid: v('conc'), short: v('conc') * 2 + v('drill') - (full ? 3 : 0) }[S.time];
+  s += { full: v('ent') + (full ? 3 : 0), key: v('conc') * 2, drill: v('drill') * 2, video: v('one') * 2 }[S.style];
+  return Math.round(s * 10) / 10;
+}
+function recommend(list) {
+  const ranked = list.map(b => Object.assign({}, b, { score: bookScore(b) })).sort((a, b) => b.score - a.score);
+  const main = ranked[0];
+  if (!main) return { ranked, main: null, side: null };
+  const rest = ranked.slice(1);
+  const need = main.drill >= 4 ? 'concept' : 'drill';          // 主力書題目多 → 搭一本補觀念；題目少 → 搭一本練題
+  const pick = need === 'drill' ? rest.filter(b => b.drill >= 4).sort((a, b) => (b.drill * 2 + (b.fresh || 2.5)) - (a.drill * 2 + (a.fresh || 2.5)))[0]
+    : rest.filter(b => b.drill <= 3 && b.btype !== main.btype).sort((a, b) => (b.ent + b.auth + (b.fresh || 2.5)) - (a.ent + a.auth + (a.fresh || 2.5)))[0];
+  const side = pick || rest[0] || null;
+  return { ranked, main, side, need: pick ? need : 'next' };
+}
+const hasRating = list => list.some(b => b.btype);
+const money = v => v == null || v === '' ? '' : 'NT$' + Number(v).toLocaleString();
+const bookPrice = b => b.price != null ? money(b.price) : (b.list_price != null ? money(b.list_price) : '');
+const scoreCell = (label, v) => `<div class="sc"><span>${label}</span>${v == null ? '<span class="mute">—</span><b></b>' : `<span class="bars" aria-label="${v} 分">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'f' : ''}"></i>`).join('')}</span><b>${v}</b>`}</div>`;
+
+function recCards(id) {
+  // 參考書推薦問答：左邊 3 個問題，右邊「最推薦」與「搭配」
+  const list = dedupBooks(booksFor(id)), c = CERTS[id];
+  const shell = inner => `<section class="card fade" id="rec">
+    <div class="cardhead" style="margin-bottom:2px"><h2>${esc(c.name)}</h2><span class="pill p-green">依書籍屬性自動推薦</span></div>
+    <p class="mute" style="font-size:14px;margin-bottom:16px">依你的熟悉度、備考時間與讀書方式推薦。</p>${inner}</section>`;
+  if (!LIVE.generated_at) return shell(`<p class="mute">${MODE === 'server' ? '按右上角「更新資料」，會自動抓主辦單位與網路書店的參考書，並依書的屬性推薦。' : '還沒有參考書資料。'}</p>`);
+  if (!list.length) return shell('<p class="mute">這次沒有找到書名相符的參考書。</p>');
+  if (!hasRating(list)) return shell(`<p class="mute">這次參考書評價程式沒有完成，先只列出書名；下次更新資料會重新評分。</p><ul style="margin:8px 0 0;padding-left:20px;line-height:1.9">${list.map(b => `<li>${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a>` : esc(b.title)}　<span class="mute">${esc(b.source || '')}</span></li>`).join('')}</ul>`);
+  const { main, side, need } = recommend(list);
+  const why = `你${PREF_TXT.level[S.level]}、${PREF_TXT.time[S.time]}、${PREF_TXT.style[S.style]}。這本是「${main.btype}」：${main.pro}。` + (main.reader_n ? `${main.reader_note}。` : '');
+  const sideWhy = !side ? '' : need === 'drill' ? `主力書的題目比較少，用這本「${side.btype}」練題目、熟悉題型。`
+    : need === 'concept' ? `刷題遇到看不懂的觀念，回頭用這本「${side.btype}」補強。` : `可以當第二本參考：${side.pro}。`;
+  const by = b => esc([b.publisher, bookPrice(b)].filter(Boolean).join('　•　'));
+  return shell(`<div class="grid2">
+      <div class="qbox"><h3 style="font-size:20px;margin-bottom:2px">你的備考需求</h3>${QUESTIONS()}</div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div class="rec main" style="flex:1.2 1 auto"><div><span class="pill" style="align-self:flex-start;background:#E8E3D2;color:#4F5B3A">最推薦你先讀</span>
+          <h3>${b2link(main)}</h3><p style="font-size:14px;line-height:1.8">${esc(why)}</p><p class="by">${by(main)}</p></div></div>
+        ${side ? `<div class="rec side" style="flex:1 1 auto"><div><span class="pill p-amber" style="align-self:flex-start">再搭配</span>
+          <h3>${b2link(side, true)}</h3><p style="font-size:13px;color:var(--ink2);line-height:1.8">${esc(sideWhy)}</p><p class="by">${by(side)}</p></div></div>` : ''}
+      </div></div>`);
+}
+const b2link = (b, dark) => b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(b.title)}</a>` : esc(b.title);
+
+function compareTable(id) {
+  const list = dedupBooks(booksFor(id));
+  if (!list.length || !hasRating(list)) return '';
+  const { ranked, main, side } = recommend(list);
+  const rows = ranked.map(b => { const isM = b.title === main.title && b.source === main.source, isS = side && b.title === side.title && b.source === side.source;
+    const srcs = [b.source].concat(b.also.map(a => a.source)).filter(Boolean).join('、');
+    return `<tr class="${isM ? 'm' : isS ? 's' : ''}"><th scope="row" style="font-weight:400">
+        <div class="tags" style="margin-bottom:4px">${isM ? '<span class="pill p-brown">最推薦</span>' : isS ? '<span class="pill p-green">搭配</span>' : ''}${b.kind === '官方出版' ? '<span class="pill p-green">官方出版</span>' : ''}${b.is_new ? '<span class="pill p-amber">新</span>' : ''}</div>
+        ${b.url ? `<a class="t" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a>` : `<span class="t">${esc(b.title)}</span>`}
+        <div class="mute" style="font-size:12px">${esc([b.publisher, b.author && b.author !== b.publisher ? b.author : '', fmtDate(b.pub_date)].filter(Boolean).join('　•　'))}</div>
+        <div style="font-size:13px;margin-top:2px">${bookPrice(b) ? `<strong style="font-size:14px">${bookPrice(b)}</strong>` : ''}${b.list_price && b.price && b.list_price !== b.price ? `<span class="mute">（定價 ${money(b.list_price)}）</span>` : ''}<span class="mute">　•　${esc(srcs)}</span></div></th>
+      <td><strong style="color:var(--ink2)">${esc(b.btype || '')}</strong></td>
+      <td>${scoreCell('時效', b.fresh)}${scoreCell('權威', b.auth)}${scoreCell('入門', b.ent)}</td>
+      <td>${scoreCell('精簡', b.conc)}${scoreCell('題量', b.drill)}${scoreCell('一本搞定', b.one)}</td>
+      <td class="mute" style="font-size:12px">${b.reader_n ? `<div class="serif" style="font-size:19px;font-weight:700;color:var(--ink)">${Number(b.reader).toFixed(1)}<span style="font-size:13px;color:#B07A00"> ★</span></div><div>${b.reader_n} 則評價${b.reader_n < 5 ? '・參考性低' : ''}</div>` : b.reader_status === '0 則' ? '書店上 0 則評價' : `無評分來源；${esc((b.reader_note || '').replace(/^只在/, ''))}`}${b.likes ? `<div>♥ ${b.likes} 人喜歡</div>` : ''}</td>
+      <td style="font-size:12.5px;color:var(--ink2)"><div>＋ ${esc(b.pro)}<br>－ ${esc(b.con)}</div><div style="margin-top:4px;font-weight:700;color:var(--ink)">適合：${esc(b.fit)}</div></td></tr>`; }).join('');
+  return `<div id="cmp" class="fade">
+    <div class="pagehead"><div><p class="crumb"><span>挑參考書</span><span>${esc(CERTS[id].name)}</span></p>
+        <h1>參考書比較</h1><p>依書籍屬性評分（1–5）；推薦結果會隨備考需求調整。</p></div>
+      <button type="button" class="btn o" data-act="top" data-to="#rec">回到推薦問答 ↑</button></div>
+    <section class="card">
+      <div class="cardhead"><h2>書籍一覽</h2><div class="tags"><span class="pill p-beige">共 ${ranked.length} 本</span><span class="pill p-brown">最推薦</span><span class="pill p-green">搭配</span></div></div>
+      <div class="scroll"><table class="tb bk" style="min-width:1060px"><thead><tr><th scope="col" style="width:31%">書籍／出版資訊／價格</th><th scope="col" style="width:8%">書型</th><th scope="col" style="width:13%">屬性評分（1–5）</th><th scope="col" style="width:14%"><span class="sr-only">屬性評分（續）</span></th><th scope="col" style="width:11%">讀者口碑</th><th scope="col" style="width:23%">優缺點與適合對象</th></tr></thead><tbody>${rows}</tbody></table></div>
+    </section>
+    <details class="how"><summary><b>評分怎麼算？資料從哪裡來？</b><span class="mute" style="font-weight:400;font-size:12px">屬性分數依書型推得，不是讀者星級評價。</span></summary><div>
+      <table class="tb" style="font-size:13px"><thead><tr><th style="width:15%">項目</th><th style="width:50%">怎麼評分</th><th>資料來源</th></tr></thead><tbody>
+        <tr><td><strong>書型</strong></td><td>看書名的關鍵字：歷屆、題庫、試題→題庫；速成、重點、總整理→速成；筆記、圖解、闖關→筆記圖解；講義→講義；學習指南與題庫、重點＋試題→重點＋試題；套書、USB、三合一→套書；主辦單位出版的其他書→官方教材。書名裡「送…」「贈…」的贈品說明不算</td><td>爬蟲抓的書名</td></tr>
+        <tr><td><strong>時效</strong></td><td>版本年份：今年或明年版 5 分，每舊一年少 1 分（最低 1 分）。先看書名裡的年份（例如 2027、115年版），沒有才用出版日期；都沒有就不評分</td><td>爬蟲抓的書名、出版日期</td></tr>
+        <tr><td><strong>權威</strong></td><td>主辦單位（研訓院、證基會、保發中心、壽險公會、產險公會）出版 5 分，其他出版社 3 分</td><td>爬蟲抓的出版社、管道</td></tr>
+        <tr><td><strong>入門・精簡・題量・一本搞定</strong></td><td>依書型給固定分數：官方教材 4・1・1・2；講義 4・2・3・3；重點＋試題 3・3・4・5；題庫 2・3・5・2；速成 4・5・3・3；筆記圖解 5・5・2・2；套書 4・2・4・5；教科書 3・1・1・1</td><td>由書型推得（不是逐本翻閱）</td></tr>
+        <tr><td><strong>讀者口碑</strong></td><td>同一本書在各書店的讀者星等合併，用加權平均：(5×4.0＋則數×這本平均)÷(5＋則數)，評價越少越接近 4.0★。「書店上 0 則評價」表示有查到、但還沒人評；「無評分來源」表示只在三民或主辦單位書店找到這本書，這些網站沒有讀者評分功能</td><td>爬蟲抓的博客來、金石堂讀者星等與則數（每次更新重抓）</td></tr>
+      </tbody></table>
+      <p class="mute" style="margin-top:8px;font-size:13px">這些分數描述書的用途，不是內容好壞；內容品質需要組員實際翻閱後評分。同一本書在多個管道出現時只列一次，價格以各網站為準。</p></div></details>
+  </div>`;
+}
+
+const pickedIds = () => Object.keys(S.picked).filter(id => CERTS[id]);
+
+function tabsBar(act, ids, cur, extra) {
+  // 分頁：我加入的證照（extra = 正在看、但還沒加入的那張）
+  const all = extra && ids.indexOf(extra) < 0 ? [extra].concat(ids) : ids;
+  return `<div class="tabs" role="tablist" aria-label="我的證照">${all.map(id => { const out = ids.indexOf(id) < 0;
+      return `<button type="button" class="tab" role="tab" aria-selected="${id === cur}" data-act="${act}" data-id="${id}"><span>${esc(CERTS[id].name)}</span><small>${out ? '瀏覽中・尚未加入' : esc(CERTS[id].feeShort)}</small></button>`; }).join('')}</div>`;
+}
+
+function emptyMine(what) {
+  const job = JOBS[S.jobId];
+  return `<main class="wrap"><div class="pagehead"><div><p class="crumb"><span>我的證照</span></p><h1>還沒有加入證照</h1></div></div>
+    <section class="card"><div class="empty" style="padding:36px 22px"><div class="ic">＋</div>
+      <p style="font-size:16px;font-weight:700;margin-bottom:4px">${what}會顯示你加入清單的證照</p>
+      <p class="mute" style="margin-bottom:18px">先回到第 1 步，在證照卡片上按「＋ 加入清單」。</p>
+      <div class="row" style="justify-content:center;flex-wrap:wrap"><button type="button" class="btn big" data-act="addMust">加入「${esc(job.name)}」的必備證照（${job.must.length} 張）</button>
+        <button type="button" class="btn o big" data-act="go" data-scr="home">← 回到選職位</button></div></div></section></main>`;
+}
+
+function myTimeline(ids) {
+  // 我加入的每張證照，最近的一場（有抓到即時資料就用即時資料）
+  const items = ids.map(id => { const nx = liveFor(id)[0];
+    return { id, name: CERTS[id].name, date: nx ? nx.date : '', label: nx ? `${fmtDate(nx.date)}　${ORG_SHORT[nx.org] || nx.org}　•　${nx.mode || ''}` : CERTS[id].next,
+      reg: nx && nx.reg_end ? `報名截止：${fmtDate(nx.reg_end)}` : '' }; })
+    .sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
+  const pk = ids.map(id => CERTS[id]), known = pk.filter(c => c.fee != null), total = known.reduce((a, c) => a + c.fee, 0);
+  return `<section class="card">
+    <div class="cardhead"><h2>我的考照時程</h2><span class="row" style="gap:14px"><span style="font-size:14px;color:var(--ink2)">${ids.length} 張證照　•　報名費合計${pk.length > known.length ? `（另 ${pk.length - known.length} 張未計）` : ''}</span><b class="serif" style="font-size:27px;color:var(--brown)">NT$${total.toLocaleString()}</b></span></div>
+    <div class="tl">${items.map(it => `<button type="button" data-act="tab" data-id="${it.id}" aria-current="${it.id === S.certId}">
+        <span>${it.date ? `<span class="d">${esc(it.date.slice(5).replace('-', '/'))}</span>` : '<span class="pill p-amber">待公告</span>'}</span>
+        <span style="font-size:17px;font-weight:700">${esc(it.name)}</span>
+        <span style="font-size:13px;color:var(--ink2);line-height:1.6">${esc(it.label)}${it.reg ? '<br>' + esc(it.reg) : ''}</span></button>`).join('')}</div>
+    <p class="mute" style="margin-top:12px;font-size:12px">${LIVE.generated_at ? '日期取自最新抓取的場次資料。' : '更新資料後，這裡會顯示各管道最新場次日期。'}</p>
+  </section>`;
+}
+
+function certDetail(id) {
+  const job = JOBS[S.jobId], c = CERTS[id];
+  const role = job.must.indexOf(id) >= 0 ? job.name + '必備' : job.plus.indexOf(id) >= 0 ? job.name + '加分' : '';
+  const nb = dedupBooks(booksFor(id)).length;
+  const short = v => v.length <= 22 && !/[，；]/.test(v);
+  return `<div style="margin-top:4px"><div class="row" style="flex-wrap:wrap;gap:10px 18px"><h1 style="font-size:28px;line-height:1.4">${esc(c.name)}</h1>
+      ${role ? `<span class="pill ${role.endsWith('加分') ? 'p-amber' : 'p-brown'}" style="font-size:13px;padding:4px 12px">${esc(role)}</span>` : ''}</div>
+    <p style="color:var(--ink2);margin:2px 0 16px">${esc(c.org)}</p></div>
+    <div class="grid2" style="align-items:stretch">
+      <section class="card" style="display:flex;flex-direction:column"><h2 style="font-size:22px;margin-bottom:4px">報考資訊</h2>
+        ${c.fields.map(([k, v]) => `<div class="kv"><span>${esc(k)}</span><span>${esc(v)}</span></div>`).join('')}
+        <div class="row" style="flex-wrap:wrap;margin-top:auto;padding-top:22px"><a class="btn big" href="${esc(c.url)}" target="_blank" rel="noopener">前往${esc(c.urlName)}報名 ↗</a>${togBtn(id, true)}</div></section>
+      <section class="card" style="margin-top:0"><div class="cardhead" style="margin-bottom:6px"><h2>考試時程</h2><span class="pill p-green">${esc(c.period)}</span></div>
+        ${c.steps.map(([t, d], i) => `<div class="st"><span class="num">${i + 1}</span><div><small>${esc(t)}</small><div class="${short(d) ? 'big' : 'txt'}">${esc(d)}</div></div></div>`).join('')}
+        <p class="note">${esc(c.note)}</p></section>
+    </div>
+    <div class="pagehead" id="chan"><div><p class="crumb"><span>我的證照</span><span>報考資訊</span></p>
+        <h1>場次與報考管道</h1><p>${esc(c.name)}</p></div>
+      <button type="button" class="btn o" data-act="top">回到考照時程 ↑</button></div>
+    ${liveSection(id)}
+    <section class="card"><h2 style="font-size:22px;margin-bottom:2px">報考管道（共 ${(c.ch || []).length} 個）</h2>
+      <p class="mute" style="font-size:14px;margin-bottom:14px">同一張證照可由不同單位或方式報考，費用與時間可能不同。</p>
+      <div class="scroll"><table class="tb" style="min-width:860px"><thead><tr><th scope="col" style="width:22%">辦理單位</th><th scope="col" style="width:10%">方式</th><th scope="col" style="width:18%">報名費</th><th scope="col" style="width:34%">場次與報名</th><th scope="col" style="width:16%">適合誰</th></tr></thead>
+      <tbody>${(c.ch || []).map(([org, way, fee, when, who]) => `<tr><th scope="row">${esc(org)}</th><td>${esc(way)}</td><td>${esc(fee)}</td><td class="${/未取得|尚未公告|待確認/.test(when) ? 'warn' : ''}">${esc(when)}</td><td style="color:var(--ink2)">${esc(who || '—')}</td></tr>`).join('')}</tbody></table></div></section>
+    <section class="card bookcta"><div class="between"><div><h2 style="font-size:22px;margin-bottom:4px">準備用書</h2>
+        <p style="color:var(--ink2)">${nb ? `已找到 ${nb} 本參考書，回答 3 個問題就能推薦適合你的書。` : LIVE.generated_at ? '這次還沒有找到這張證照的參考書，可前往下一步查看。' : '更新資料後，會自動找這張證照的參考書並推薦。'}</p></div>
+      <button type="button" class="btn big" data-act="books" data-id="${id}">前往挑參考書 →</button></div></section>`;
+}
+
+function certView() {
+  const ids = pickedIds();
+  let id = S.certId;
+  if (!CERTS[id] || (ids.indexOf(id) < 0 && !S.browsing)) id = ids[0];
+  if (!id) return emptyMine('第 2 步「看證照」');
+  S.certId = id;
+  return `<main class="wrap">
+    <div class="pagehead"><div><p class="crumb"><span>我的證照</span></p><h1>考照時程與報考資訊</h1><p>集中管理已加入的證照及考試安排。</p></div>
+      <button type="button" class="btn o" data-act="go" data-scr="home">＋ 回到選職位加更多</button></div>
+    ${ids.length ? myTimeline(ids) : ''}
+    ${tabsBar('tab', ids, id, S.browsing ? id : null)}
+    <div id="detail" class="fade">${certDetail(id)}</div>
+  </main>`;
+}
+
+function booksView() {
+  const ids = pickedIds();
+  if (!ids.length) return emptyMine('第 3 步「挑參考書」');
+  let id = S.bookId;
+  if (ids.indexOf(id) < 0) id = ids[0];
+  S.bookId = id;
+  const n = dedupBooks(booksFor(id)).length, can = n && hasRating(booksFor(id));
+  return `<main class="wrap">
+    <div class="pagehead"><div><p class="crumb"><span>我的證照</span><span>挑參考書</span></p><h1>找到適合你的參考書</h1><p>選擇已加入的證照，回答三個問題，依書籍屬性獲得建議。</p></div></div>
+    ${tabsBar('btab', ids, id)}
+    ${recCards(id)}
+    ${can ? `<section class="card"><div class="between"><div><h2 style="font-size:22px;margin-bottom:2px">參考書比較</h2><p class="mute" style="font-size:14px">比較書型、六項屬性評分、讀者口碑及各書優缺點（共 ${n} 本）。</p></div>
+      <button type="button" class="btn" data-act="cmp" aria-expanded="${S.cmp}">${S.cmp ? '收起比較 ↑' : '查看完整比較 →'}</button></div></section>
+      ${S.cmp ? compareTable(id) : ''}` : ''}
+  </main>`;
+}
+
+const STEP_NAME = { home: '選職位', cert: '看證照', books: '挑參考書' };
+let lastView = '';
+function render() {
+  const keep = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.act : null;
+  const view = S.screen + ':' + (S.screen === 'home' ? S.jobId : '');
+  const y = window.scrollY;
+  document.getElementById('app').innerHTML = `<div id="hdr" class="top">${header()}</div><div id="main" class="${view !== lastView ? 'fade' : ''}">${S.screen === 'home' ? homeView() : S.screen === 'books' ? booksView() : certView()}
+    <footer class="wrap"><div class="foot"><span>金融考照通　／　資料取自各主辦單位與網路書店，報名前請以官網為準</span><span>${STEP_NAME[S.screen]}</span></div></footer></div>`;
+  if (view === lastView) window.scrollTo(0, y);
+  lastView = view;
+  if (keep === 'ind' || keep === 'job') { const el = document.querySelector(`[data-act="${keep}"]`); if (el) el.focus(); }
+}
+function renderHeader() {                       // 更新進度只重畫上方，不動頁面內容
+  const h = document.getElementById('hdr'); if (!h) return render();
+  h.innerHTML = header();
+}
+function toggleCert(id) {                       // 加入／移除只改按鈕和清單
+  const p = Object.assign({}, S.picked); if (p[id]) delete p[id]; else p[id] = 1; S.picked = p;
+  if (S.screen !== 'home') {
+    if (p[id] && S.screen === 'books') S.bookId = id;
+    if (!p[id] && S.screen === 'cert' && S.certId === id) S.browsing = true;   // 移除正在看的那張：留在原頁
+    render(); return; }
+  renderHeader();
+  document.querySelectorAll(`button[data-act="toggle"][data-id="${id}"]`).forEach(b => {
+    if (b.closest('#cart')) return;
+    b.outerHTML = togBtn(id, b.classList.contains('big')); });
+  const cart = document.getElementById('cart'); if (cart) cart.innerHTML = cartHTML(true);
+}
+const scrollToEl = sel => { const el = document.querySelector(sel); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 140, behavior: 'smooth' }); };
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-act]');
+  if (S.dl && (!t || (t.dataset.act !== 'dl' && t.dataset.act !== 'dlpick'))) { S.dl = false; renderHeader(); }
+  if (!t || t.tagName === 'SELECT') return;
+  const a = t.dataset.act;
+  if (a === 'go') go(t.dataset.scr, t.dataset.id);
+  else if (a === 'toggle') toggleCert(t.dataset.id);
+  else if (a === 'tab') { S.certId = t.dataset.id; S.browsing = !S.picked[t.dataset.id]; S.showAll = false; render(); const d = document.getElementById('detail'); if (d && d.getBoundingClientRect().top < 120) scrollToEl('#detail'); }
+  else if (a === 'btab') { S.bookId = t.dataset.id; render(); }
+  else if (a === 'books') { S.bookId = t.dataset.id; S.screen = 'books'; render(); window.scrollTo(0, 0); }
+  else if (a === 'addMust') { const p = Object.assign({}, S.picked); JOBS[S.jobId].must.forEach(x => { p[x] = 1; }); S.picked = p; render(); }
+  else if (a === 'pick') { S[t.dataset.key] = t.dataset.val; render(); }
+  else if (a === 'cmp') { S.cmp = !S.cmp; render(); if (S.cmp) scrollToEl('#cmp'); }
+  else if (a === 'top') { if (t.dataset.to) scrollToEl(t.dataset.to); else window.scrollTo({ top: 0, behavior: 'smooth' }); }
+  else if (a === 'clear') { S.picked = {}; document.querySelectorAll('button[data-act="toggle"][aria-pressed="true"]').forEach(b => { if (!b.closest('#cart')) b.outerHTML = togBtn(b.dataset.id, b.classList.contains('big')); }); const cart = document.getElementById('cart'); if (cart) cart.innerHTML = cartHTML(); renderHeader(); }
+  else if (a === 'update') startUpdate();
+  else if (a === 'panel') { S.panel = false; renderHeader(); }
+  else if (a === 'dl') { S.dl = !S.dl; renderHeader(); }
+  else if (a === 'dlpick') { S.dl = false; setTimeout(renderHeader, 0); }
+  else if (a === 'showAll') set({ showAll: !S.showAll });
+});
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset.act === 'job' || t.dataset.act === 'ind') {
+    const id = t.dataset.act === 'job' ? t.value : IND_FIRST[t.value]; set({ jobId: id });
+  }
+});
+
+init();
+</script>
+</body>
+</html>
