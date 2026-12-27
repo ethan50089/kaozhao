@@ -159,7 +159,7 @@ header{background:var(--hdr);border-bottom:1px solid var(--line)}
 .bars{display:inline-flex;gap:3px;vertical-align:-1px}
 .bars i{width:10px;height:10px;border-radius:2px;background:#E7DCCD}
 .bars i.f{background:#8B5A44}
-.sc{display:grid;grid-template-columns:4.2em auto 14px;align-items:center;gap:8px;font-size:12px;white-space:nowrap;color:var(--ink2);line-height:1.9}
+.sc{display:grid;grid-template-columns:4.4em auto 14px;cursor:help;align-items:center;gap:8px;font-size:12px;white-space:nowrap;color:var(--ink2);line-height:1.9}
 .sc b{color:var(--ink);font-size:12px}
 .bk td,.bk th{font-size:13px}
 .bk .t{font-size:15px;font-weight:700;color:var(--brown);text-decoration:none}
@@ -587,7 +587,9 @@ function recommend(list) {
 const hasRating = list => list.some(b => b.btype);
 const money = v => v == null || v === '' ? '' : 'NT$' + Number(v).toLocaleString();
 const bookPrice = b => b.price != null ? money(b.price) : (b.list_price != null ? money(b.list_price) : '');
-const scoreCell = (label, v) => `<div class="sc"><span>${label}</span>${v == null ? '<span class="mute">—</span><b></b>' : `<span class="bars" aria-label="${v} 分">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'f' : ''}"></i>`).join('')}</span><b>${v}</b>`}</div>`;
+const SCORE_TIP = { '時效性': '書的版本有多新：今年或明年版 5 分，每舊一年少 1 分', '入門': '沒學過的人能不能看懂：講解越完整、越好入門分數越高', '重點濃縮': '內容濃縮成重點的程度：分數越高越薄、讀得越快，但細節越少', '題量': '書裡附的練習題、歷屆試題多不多', '一本搞定': '只買這一本就能準備到考試的程度' };
+const officialCell = b => `<div class="sc" title="是不是考試主辦單位自己出版（只看出版單位，不代表書的好壞）"><span>出版</span><span class="pill ${b.auth === 5 ? 'p-green' : 'p-beige'}" style="justify-self:start">${b.auth === 5 ? '官方' : '非官方'}</span><b></b></div>`;
+const scoreCell = (label, v) => `<div class="sc" title="${SCORE_TIP[label] || ''}"><span>${label}</span>${v == null ? '<span class="mute">—</span><b></b>' : `<span class="bars" aria-label="${v} 分">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'f' : ''}"></i>`).join('')}</span><b>${v}</b>`}</div>`;
 
 function recCards(id) {
   // 參考書推薦問答：左邊 3 個問題，右邊「最推薦」與「搭配」
@@ -626,13 +628,13 @@ function compareTable(id) {
         <div class="mute" style="font-size:12px">${esc([b.publisher, b.author && b.author !== b.publisher ? b.author : '', fmtDate(b.pub_date)].filter(Boolean).join('　•　'))}</div>
         <div style="font-size:13px;margin-top:2px">${bookPrice(b) ? `<strong style="font-size:14px">${bookPrice(b)}</strong>` : ''}${b.list_price && b.price && b.list_price !== b.price ? `<span class="mute">（定價 ${money(b.list_price)}）</span>` : ''}<span class="mute">　•　${esc(srcs)}</span></div></th>
       <td><strong style="color:var(--ink2)">${esc(b.btype || '')}</strong></td>
-      <td>${scoreCell('時效', b.fresh)}${scoreCell('權威', b.auth)}${scoreCell('入門', b.ent)}</td>
-      <td>${scoreCell('精簡', b.conc)}${scoreCell('題量', b.drill)}${scoreCell('一本搞定', b.one)}</td>
+      <td>${scoreCell('時效性', b.fresh)}${scoreCell('入門', b.ent)}${officialCell(b)}</td>
+      <td>${scoreCell('重點濃縮', b.conc)}${scoreCell('題量', b.drill)}${scoreCell('一本搞定', b.one)}</td>
       <td class="mute" style="font-size:12px">${b.reader_n ? `<div class="serif" style="font-size:19px;font-weight:700;color:var(--ink)">${Number(b.reader).toFixed(1)}<span style="font-size:13px;color:#B07A00"> ★</span></div><div>${b.reader_n} 則評價${b.reader_n < 5 ? '・參考性低' : ''}</div>` : b.reader_status === '0 則' ? '書店上 0 則評價' : `無評分來源；${esc((b.reader_note || '').replace(/^只在/, ''))}`}${b.likes ? `<div>♥ ${b.likes} 人喜歡</div>` : ''}</td>
       <td style="font-size:12.5px;color:var(--ink2)"><div>＋ ${esc(b.pro)}<br>－ ${esc(b.con)}</div><div style="margin-top:4px;font-weight:700;color:var(--ink)">適合：${esc(b.fit)}</div></td></tr>`; }).join('');
   return `<div id="cmp" class="fade">
     <div class="pagehead"><div><p class="crumb"><span>挑參考書</span><span>${esc(CERTS[id].name)}</span></p>
-        <h1>參考書比較</h1><p>依書籍屬性評分（1–5）；推薦結果會隨備考需求調整。</p></div>
+        <h1>參考書比較</h1><p>依書籍屬性評分（1–5），分數高不代表書比較好，只代表這方面比較強；推薦結果會隨備考需求調整。滑鼠移到項目上可看說明。</p></div>
       <button type="button" class="btn o" data-act="top" data-to="#rec">回到推薦問答 ↑</button></div>
     <section class="card">
       <div class="cardhead"><h2>書籍一覽</h2><div class="tags"><span class="pill p-beige">共 ${ranked.length} 本</span><span class="pill p-brown">最推薦</span><span class="pill p-green">搭配</span></div></div>
@@ -641,9 +643,9 @@ function compareTable(id) {
     <details class="how"><summary><b>評分怎麼算？資料從哪裡來？</b><span class="mute" style="font-weight:400;font-size:12px">屬性分數依書型推得，不是讀者星級評價。</span></summary><div>
       <table class="tb" style="font-size:13px"><thead><tr><th style="width:15%">項目</th><th style="width:50%">怎麼評分</th><th>資料來源</th></tr></thead><tbody>
         <tr><td><strong>書型</strong></td><td>看書名的關鍵字：歷屆、題庫、試題→題庫；速成、重點、總整理→速成；筆記、圖解、闖關→筆記圖解；講義→講義；學習指南與題庫、重點＋試題→重點＋試題；套書、USB、三合一→套書；主辦單位出版的其他書→官方教材。書名裡「送…」「贈…」的贈品說明不算</td><td>書名</td></tr>
-        <tr><td><strong>時效</strong></td><td>版本年份：今年或明年版 5 分，每舊一年少 1 分（最低 1 分）。先看書名裡的年份（例如 2027、115年版），沒有才用出版日期；都沒有就不評分</td><td>書名、出版日期</td></tr>
-        <tr><td><strong>權威</strong></td><td>主辦單位（研訓院、證基會、保發中心、壽險公會、產險公會）出版 5 分，其他出版社 3 分</td><td>出版社、管道</td></tr>
-        <tr><td><strong>入門・精簡・題量・一本搞定</strong></td><td>依書型給固定分數：官方教材 4・1・1・2；講義 4・2・3・3；重點＋試題 3・3・4・5；題庫 2・3・5・2；速成 4・5・3・3；筆記圖解 5・5・2・2；套書 4・2・4・5；教科書 3・1・1・1</td><td>由書型推得（不是逐本翻閱）</td></tr>
+        <tr><td><strong>時效性</strong></td><td>書是哪一年的版本（不是購買期限）：今年或明年版 5 分，每舊一年少 1 分（最低 1 分）。先看書名裡的年份（例如 2027、115年版），沒有才用出版日期；都沒有就不評分</td><td>書名、出版日期</td></tr>
+        <tr><td><strong>出版（官方／非官方）</strong></td><td>考試主辦單位（研訓院、證基會、保發中心、壽險公會、產險公會）自己出版標「官方」，其他出版社標「非官方」。只看出版單位，不代表非官方的書內容比較差；推薦時官方出版會稍微加分</td><td>出版社、管道</td></tr>
+        <tr><td><strong>入門・重點濃縮・題量・一本搞定</strong></td><td>入門：沒學過的人看不看得懂；重點濃縮：濃縮成重點的程度，越高越薄、讀得越快但細節越少；題量：附的練習題和歷屆試題多不多；一本搞定：只買這本能準備到什麼程度。依書型給固定分數（依序為入門・重點濃縮・題量・一本搞定）：官方教材 4・1・1・2；講義 4・2・3・3；重點＋試題 3・3・4・5；題庫 2・3・5・2；速成 4・5・3・3；筆記圖解 5・5・2・2；套書 4・2・4・5；教科書 3・1・1・1</td><td>由書型推得（不是逐本翻閱）</td></tr>
         <tr><td><strong>讀者口碑</strong></td><td>同一本書在各書店的讀者星等合併，用加權平均：(5×4.0＋則數×這本平均)÷(5＋則數)，評價越少越接近 4.0★。「書店上 0 則評價」表示有查到、但還沒人評；「無評分來源」表示只在三民或主辦單位書店找到這本書，這些網站沒有讀者評分功能</td><td>博客來、金石堂讀者星等與則數（每次更新重抓）</td></tr>
       </tbody></table>
       <p class="mute" style="margin-top:8px;font-size:13px">這些分數描述書的用途，不是內容好壞；內容品質需要組員實際翻閱後評分。同一本書在多個管道出現時只列一次，價格以各網站為準。</p></div></details>
