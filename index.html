@@ -191,7 +191,7 @@ details.how>div{padding:0 16px 14px}
 .g-tick{position:absolute;top:0;bottom:0;border-left:1px solid #EFE6DA}
 .g-tick span{position:absolute;top:6px;left:4px;white-space:nowrap}
 .g-prep{position:absolute;top:15px;height:16px;border-radius:4px;background:#E8D5BF;border:1px solid #CFAF8E}
-.g-reg{position:absolute;top:9px;width:3px;height:28px;border-radius:2px;background:#D9A441}
+.g-reg{position:absolute;top:5px;width:20px;height:36px;margin-left:-8.5px;padding:0;border:0;background:none;cursor:pointer;z-index:3}.g-reg::before{content:"";position:absolute;left:8.5px;top:4px;width:3px;height:28px;border-radius:2px;background:#D9A441;transition:width .12s,left .12s}.g-reg:hover::before,.g-reg:focus-visible::before,.g-reg.on::before{left:7.5px;width:5px;background:#C48A1E}.g-reg:focus-visible{outline:2px solid var(--brown);outline-offset:1px;border-radius:4px}.g-reg .tip{display:none;position:absolute;top:50%;left:24px;transform:translateY(-50%);white-space:nowrap;background:var(--ink);color:#fff;font-size:12.5px;font-weight:700;line-height:1.4;padding:5px 9px;border-radius:6px;box-shadow:0 2px 8px rgba(59,42,33,.25);pointer-events:none}.g-reg .tip small{display:block;font-weight:400;opacity:.85;font-size:11.5px}.g-reg.left .tip{left:auto;right:24px}.g-reg:hover .tip,.g-reg:focus-visible .tip,.g-reg.on .tip{display:block}
 .g-exam{position:absolute;top:13px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--brown);border:3px solid #FFFCF7;box-shadow:0 0 0 1px var(--brown)}
 .g-lab{position:absolute;top:13px;font-size:12px;font-weight:700;color:var(--brown);white-space:nowrap}
 .g-today{position:absolute;top:0;bottom:0;width:2px;background:#5E8A4A;z-index:1}
@@ -746,7 +746,7 @@ function rankSection(ids) {
         ${ticks.map(t => `<div class="g-tick" style="left:${x(t)}%"></div>`).join('')}
         ${i === 0 ? `<div class="g-today" style="left:0"><span>今天 ${md(today)}</span></div>` : '<div class="g-today" style="left:0"></div>'}
         ${r.pick ? `<div class="g-prep" style="left:${x(r.start)}%;width:${Math.max(0.6, x(r.pick.date) - x(r.start))}%" title="準備期間 ${fmtDate(r.start)} – ${fmtDate(r.pick.date)}"></div>
-          ${r.pick.reg && r.pick.reg <= end ? `<div class="g-reg" style="left:${x(r.pick.reg)}%" title="報名截止 ${fmtDate(r.pick.reg)}"></div>` : ''}
+          ${r.pick.reg && r.pick.reg <= end ? (() => { const left = Math.round((new Date(r.pick.reg) - new Date(today)) / 864e5); return `<button type="button" class="g-reg${x(r.pick.reg) > 70 ? ' left' : ''}" data-act="gtip" style="left:${x(r.pick.reg)}%" aria-label="報名截止 ${fmtDate(r.pick.reg)}"><span class="tip">報名截止 ${esc(fmtDate(r.pick.reg))}<small>${left > 0 ? `還有 ${left} 天` : left === 0 ? '今天截止' : '已截止'}・${esc(r.pick.org)} ${md(r.pick.date)} 場次</small></span></button>`; })() : ''}
           <div class="g-exam" style="left:${x(r.pick.date)}%" title="考試 ${fmtDate(r.pick.date)}"></div>
           <span class="g-lab" style="${x(r.pick.date) > 85 ? `right:${100 - x(r.pick.date) + 2}%` : `left:calc(${x(r.pick.date)}% + 14px)`}">${md(r.pick.date)}</span>` : '<span class="g-lab" style="left:10px;color:var(--amberT)">場次排不下</span>'}
       </div></div>`).join('')}
@@ -895,8 +895,10 @@ const scrollToEl = sel => { const el = document.querySelector(sel); if (el) wind
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-act]');
   if (S.dl && (!t || (t.dataset.act !== 'dl' && t.dataset.act !== 'dlpick'))) { S.dl = false; renderHeader(); }
+  document.querySelectorAll('.g-reg.on').forEach(g => { if (g !== t) g.classList.remove('on'); });   // 點別處就收起截止日提示
   if (!t || t.tagName === 'SELECT') return;
   const a = t.dataset.act;
+  if (a === 'gtip') { t.classList.toggle('on'); return; }
   if (a === 'go') go(t.dataset.scr, t.dataset.id);
   else if (a === 'toggle') toggleCert(t.dataset.id);
   else if (a === 'tab') { S.certId = t.dataset.id; S.browsing = !S.picked[t.dataset.id]; S.showAll = false; render(); const d = document.getElementById('detail'); if (d && d.getBoundingClientRect().top < 120) scrollToEl('#detail'); }
