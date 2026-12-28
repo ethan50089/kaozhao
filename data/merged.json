@@ -64,8 +64,8 @@
    "sessions": "",
    "certs": "",
    "books": 212,
-   "crawled_at": "2026-12-27 15:00:23",
-   "message": "完成：評分 212 本、推薦 68 筆"
+   "crawled_at": "2026-12-28 03:56:11",
+   "message": "完成：評分 212 本、推薦 68 筆（評分規則更新後重新評價）"
   }
  ],
  "sessions": [
@@ -31044,21 +31044,22 @@
    "btype": "筆記圖解",
    "fresh": 5,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31091,9 +31092,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31114,8 +31116,8 @@
    "btype": "題庫",
    "fresh": 4,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -31126,9 +31128,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31149,7 +31152,7 @@
    "btype": "講義",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -31161,9 +31164,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31184,8 +31188,8 @@
    "btype": "題庫",
    "fresh": 4,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -31196,9 +31200,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31219,21 +31224,22 @@
    "btype": "筆記圖解",
    "fresh": 3,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31266,9 +31272,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31289,8 +31296,8 @@
    "btype": "題庫",
    "fresh": 1,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -31301,9 +31308,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "ethics",
@@ -31324,8 +31332,8 @@
    "btype": "題庫",
    "fresh": 1,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -31336,9 +31344,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31359,8 +31368,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -31371,9 +31380,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31406,9 +31416,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31441,9 +31452,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31464,21 +31476,22 @@
    "btype": "速成",
    "fresh": 3,
    "auth": 5,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍；主辦單位出版",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31499,8 +31512,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -31511,9 +31524,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31534,21 +31548,22 @@
    "btype": "速成",
    "fresh": 3,
    "auth": 5,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍；主辦單位出版",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31569,21 +31584,22 @@
    "btype": "筆記圖解",
    "fresh": 5,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31604,21 +31620,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31651,9 +31668,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31674,8 +31692,8 @@
    "btype": "題庫",
    "fresh": 3,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -31686,9 +31704,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31709,7 +31728,7 @@
    "btype": "講義",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -31719,11 +31738,12 @@
    "reader_rating": 5.0,
    "reader_count": 1,
    "likes": 25,
-   "reader": 4.2,
+   "reader": 5.0,
    "reader_n": 1,
-   "reader_rank": 4.2,
+   "reader_rank": null,
    "reader_status": "有評價",
-   "reader_note": "讀者評價 5.0★，共 1 則（金石堂 5.0★（1 則））；則數少，參考性低"
+   "reader_note": "讀者評價 5.0★，共 1 則（金石堂 5.0★（1 則））；則數少，參考性低；這次所有書合計只有 2 則評價，口碑不列入推薦",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31744,8 +31764,8 @@
    "btype": "題庫",
    "fresh": 1,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -31756,9 +31776,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31779,21 +31800,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31814,7 +31836,7 @@
    "btype": "講義",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -31826,9 +31848,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31861,9 +31884,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "trust",
@@ -31896,9 +31920,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -31931,9 +31956,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在壽險公會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在壽險公會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -31966,9 +31992,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -31989,21 +32016,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -32024,21 +32052,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -32059,21 +32088,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -32094,21 +32124,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -32129,21 +32160,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "life",
@@ -32164,21 +32196,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32211,9 +32244,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在保發中心找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在保發中心找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32234,8 +32268,8 @@
    "btype": "題庫",
    "fresh": 4,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -32246,9 +32280,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在壽險公會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在壽險公會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32281,9 +32316,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32316,9 +32352,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32339,21 +32376,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32386,9 +32424,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32409,21 +32448,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32444,21 +32484,22 @@
    "btype": "速成",
    "fresh": 2,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "invest",
@@ -32479,21 +32520,22 @@
    "btype": "速成",
    "fresh": 2,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32514,8 +32556,8 @@
    "btype": "題庫",
    "fresh": 4,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -32526,9 +32568,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32561,9 +32604,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32596,9 +32640,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32631,9 +32676,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32654,8 +32700,8 @@
    "btype": "題庫",
    "fresh": 4,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -32666,9 +32712,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32689,21 +32736,22 @@
    "btype": "筆記圖解",
    "fresh": 5,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32724,21 +32772,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32771,9 +32820,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32794,21 +32844,22 @@
    "btype": "速成",
    "fresh": 3,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32829,7 +32880,7 @@
    "btype": "講義",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -32841,9 +32892,10 @@
    "likes": 7,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32864,8 +32916,8 @@
    "btype": "題庫",
    "fresh": 1,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -32876,9 +32928,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32899,21 +32952,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32934,21 +32988,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -32969,7 +33024,7 @@
    "btype": "講義",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -32981,9 +33036,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -33016,9 +33072,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fp",
@@ -33039,21 +33096,22 @@
    "btype": "速成",
    "fresh": 3,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33086,9 +33144,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33121,9 +33180,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33156,9 +33216,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33191,9 +33252,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33226,9 +33288,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33261,9 +33324,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33296,9 +33360,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33331,9 +33396,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33366,9 +33432,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33401,9 +33468,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33436,9 +33504,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33471,9 +33540,10 @@
    "likes": 7,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33506,9 +33576,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sec",
@@ -33529,21 +33600,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33576,9 +33648,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33611,9 +33684,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33646,9 +33720,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33681,9 +33756,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33716,9 +33792,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33739,8 +33816,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -33751,9 +33828,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33786,9 +33864,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33809,21 +33888,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33856,9 +33936,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33879,21 +33960,22 @@
    "btype": "速成",
    "fresh": 2,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33924,11 +34006,12 @@
    "reader_rating": 5.0,
    "reader_count": 1,
    "likes": 9,
-   "reader": 4.2,
+   "reader": 5.0,
    "reader_n": 1,
-   "reader_rank": 4.2,
+   "reader_rank": null,
    "reader_status": "有評價",
-   "reader_note": "讀者評價 5.0★，共 1 則（金石堂 5.0★（1 則））；則數少，參考性低"
+   "reader_note": "讀者評價 5.0★，共 1 則（金石堂 5.0★（1 則））；則數少，參考性低；這次所有書合計只有 2 則評價，口碑不列入推薦",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33949,8 +34032,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -33961,9 +34044,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -33984,21 +34068,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -34031,9 +34116,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "senior",
@@ -34066,9 +34152,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34101,9 +34188,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34136,9 +34224,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34171,9 +34260,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34206,9 +34296,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34241,9 +34332,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34276,9 +34368,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34311,9 +34404,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34346,9 +34440,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34381,9 +34476,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34416,9 +34512,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34439,21 +34536,22 @@
    "btype": "速成",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2015 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2015 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34486,9 +34584,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34521,9 +34620,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fut",
@@ -34544,21 +34644,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34591,9 +34692,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34626,9 +34728,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34661,9 +34764,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34684,8 +34788,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -34696,9 +34800,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34719,8 +34824,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -34731,9 +34836,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34766,9 +34872,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34801,9 +34908,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34824,21 +34932,22 @@
    "btype": "筆記圖解",
    "fresh": 5,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34871,9 +34980,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34906,9 +35016,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34941,9 +35052,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34964,7 +35076,7 @@
    "btype": "講義",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -34976,9 +35088,10 @@
    "likes": 2,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -34999,8 +35112,8 @@
    "btype": "題庫",
    "fresh": 1,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -35011,9 +35124,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -35034,21 +35148,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -35069,7 +35184,7 @@
    "btype": "講義",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -35081,9 +35196,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "credit",
@@ -35116,9 +35232,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35139,8 +35256,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -35151,9 +35268,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35186,9 +35304,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35221,9 +35340,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35256,9 +35376,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35279,8 +35400,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -35291,9 +35412,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35326,9 +35448,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35349,21 +35472,22 @@
    "btype": "筆記圖解",
    "fresh": 5,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35396,9 +35520,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35431,9 +35556,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35466,9 +35592,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35489,7 +35616,7 @@
    "btype": "講義",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -35501,9 +35628,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35524,8 +35652,8 @@
    "btype": "題庫",
    "fresh": 1,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -35536,9 +35664,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35571,9 +35700,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35606,9 +35736,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35629,7 +35760,7 @@
    "btype": "講義",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 5,
    "conc": 2,
    "drill": 3,
    "one": 3,
@@ -35641,9 +35772,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fx",
@@ -35676,9 +35808,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35711,9 +35844,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35746,9 +35880,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35781,9 +35916,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35816,9 +35952,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35851,9 +35988,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35886,9 +36024,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35921,9 +36060,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35956,9 +36096,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "risk",
@@ -35979,21 +36120,22 @@
    "btype": "速成",
    "fresh": 2,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2023 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36026,9 +36168,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36061,9 +36204,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36096,9 +36240,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36131,9 +36276,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在研訓院、三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36154,21 +36300,22 @@
    "btype": "筆記圖解",
    "fresh": 5,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36189,21 +36336,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36236,9 +36384,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36271,9 +36420,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36306,9 +36456,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36329,21 +36480,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36376,9 +36528,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36399,21 +36552,22 @@
    "btype": "速成",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2020 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2020 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "aml",
@@ -36434,21 +36588,22 @@
    "btype": "筆記圖解",
    "fresh": 1,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫；2019 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫；2019 年的版本，近年修法與新題型要自己補",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36469,8 +36624,8 @@
    "btype": "題庫",
    "fresh": 5,
    "auth": 5,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型；主辦單位出版",
@@ -36481,9 +36636,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在產險公會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在產險公會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36516,9 +36672,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36551,9 +36708,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36586,9 +36744,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36609,21 +36768,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36656,9 +36816,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36691,9 +36852,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36714,21 +36876,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36749,21 +36912,22 @@
    "btype": "速成",
    "fresh": 3,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "prop",
@@ -36784,21 +36948,22 @@
    "btype": "速成",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2019 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2019 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -36831,9 +36996,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在壽險公會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在壽險公會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -36866,9 +37032,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -36901,9 +37068,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -36924,21 +37092,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -36959,21 +37128,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -36994,21 +37164,22 @@
    "btype": "速成",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2020 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2020 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -37029,21 +37200,22 @@
    "btype": "速成",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2014 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2014 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": 1,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -37076,9 +37248,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -37099,21 +37272,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -37134,21 +37308,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -37169,21 +37344,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "fxpolicy",
@@ -37204,21 +37380,22 @@
    "btype": "速成",
    "fresh": 1,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到；2021 年的版本，近年修法與新題型要自己補",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到；2021 年的版本，近年修法與新題型要自己補",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37251,9 +37428,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37286,9 +37464,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37321,9 +37500,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37356,9 +37536,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在證基會找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37391,9 +37572,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37426,9 +37608,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37461,9 +37644,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37496,9 +37680,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37531,9 +37716,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37566,9 +37752,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37601,9 +37788,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37636,9 +37824,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37671,9 +37860,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37706,9 +37896,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37741,9 +37932,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "sitca",
@@ -37776,9 +37968,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -37811,9 +38004,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -37846,9 +38040,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -37881,9 +38076,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -37904,21 +38100,22 @@
    "btype": "筆記圖解",
    "fresh": 5,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -37951,9 +38148,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -37974,21 +38172,22 @@
    "btype": "筆記圖解",
    "fresh": 4,
    "auth": 3,
-   "ent": 5,
+   "ent": 3,
    "conc": 5,
    "drill": 2,
    "one": 2,
    "pro": "圖表與口訣多，好讀好記",
-   "con": "題目少，需要另外搭配題庫",
+   "con": "講解精簡、題目少，適合讀過一輪後整理，需另外搭配題庫",
    "fit": "考前衝刺、喜歡圖表整理",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -38009,21 +38208,22 @@
    "btype": "速成",
    "fresh": 5,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -38044,21 +38244,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "deriv",
@@ -38091,9 +38292,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38126,9 +38328,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38161,9 +38364,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38196,9 +38400,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38219,21 +38424,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": 0,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38266,9 +38472,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38289,8 +38496,8 @@
    "btype": "題庫",
    "fresh": 1,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -38301,9 +38508,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "0 則",
-   "reader_note": "金石堂上這本書目前 0 則讀者評價"
+   "reader_note": "金石堂上這本書目前 0 則讀者評價",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38336,9 +38544,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38359,8 +38568,8 @@
    "btype": "題庫",
    "fresh": 4,
    "auth": 3,
-   "ent": 2,
-   "conc": 3,
+   "ent": 1,
+   "conc": 2,
    "drill": 5,
    "one": 2,
    "pro": "題量大、最貼近考試題型",
@@ -38371,9 +38580,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38394,21 +38604,22 @@
    "btype": "速成",
    "fresh": 4,
    "auth": 3,
-   "ent": 4,
+   "ent": 2,
    "conc": 5,
    "drill": 3,
    "one": 3,
    "pro": "濃縮成重點，最快抓到考試範圍",
-   "con": "內容較精簡，冷門考點可能沒寫到",
+   "con": "講解精簡，最好有一點基礎；冷門考點可能沒寫到",
    "fit": "時間不多、想先掌握重點",
    "reader_rating": null,
    "reader_count": null,
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   },
   {
    "project_id": "audit",
@@ -38441,9 +38652,10 @@
    "likes": null,
    "reader": null,
    "reader_n": 0,
-   "reader_rank": 4.0,
+   "reader_rank": null,
    "reader_status": "無評分來源",
-   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能"
+   "reader_note": "只在三民找到這本書，這些網站沒有讀者評分功能",
+   "reader_prior": null
   }
  ],
  "certs": [

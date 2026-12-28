@@ -567,7 +567,7 @@ const PREF_TXT = { level: { zero: '零基礎', some: '學過一些', major: '本
   style: { full: '想要完整解說', key: '想看重點整理', drill: '想大量刷題', video: '想用一本搞定' } };
 function bookScore(b) {
   const v = k => (b[k] == null ? 2.5 : b[k]), full = b.btype === '官方教材' || b.btype === '講義';
-  let s = v('fresh') + v('auth') * 0.5 + (b.reader_rank == null ? 0 : b.reader_rank - 4);   // 讀者口碑：高於 4.0★ 加分
+  let s = v('fresh') + v('auth') * 0.5 + (b.reader_rank == null || b.reader_prior == null ? 0 : b.reader_rank - b.reader_prior);   // 讀者口碑：評價夠多時才列入，高於全體平均加分
   s += { zero: v('ent') * 2, some: v('ent') + v('drill') * 0.5, major: v('drill') * 1.5 + v('conc') * 0.5 }[S.level];
   s += { long: full ? 3 : 0, mid: v('conc'), short: v('conc') * 2 + v('drill') - (full ? 3 : 0) }[S.time];
   s += { full: v('ent') + (full ? 3 : 0), key: v('conc') * 2, drill: v('drill') * 2, video: v('one') * 2 }[S.style];
@@ -587,7 +587,7 @@ function recommend(list) {
 const hasRating = list => list.some(b => b.btype);
 const money = v => v == null || v === '' ? '' : 'NT$' + Number(v).toLocaleString();
 const bookPrice = b => b.price != null ? money(b.price) : (b.list_price != null ? money(b.list_price) : '');
-const SCORE_TIP = { '時效性': '書的版本有多新：今年或明年版 5 分，每舊一年少 1 分', '入門': '沒學過的人能不能看懂：講解越完整、越好入門分數越高', '重點濃縮': '內容濃縮成重點的程度：分數越高越薄、讀得越快，但細節越少', '題量': '書裡附的練習題、歷屆試題多不多', '一本搞定': '只買這一本就能準備到考試的程度' };
+const SCORE_TIP = { '時效性': '書的版本有多新：今年或明年版 5 分，每舊一年少 1 分', '入門': '沒學過的人能不能看懂：從觀念講起、講解越完整，分數越高', '重點濃縮': '寫法只講重點的程度：分數越高越精簡、讀得越快，但細節越少（依書型推估，不代表頁數）', '題量': '書裡附的練習題、歷屆試題多不多', '一本搞定': '只買這一本就能準備到考試的程度' };
 const officialCell = b => `<div class="sc" title="是不是考試主辦單位自己出版（只看出版單位，不代表書的好壞）"><span>出版</span><span class="pill ${b.auth === 5 ? 'p-green' : 'p-beige'}" style="justify-self:start">${b.auth === 5 ? '官方' : '非官方'}</span><b></b></div>`;
 const scoreCell = (label, v) => `<div class="sc" title="${SCORE_TIP[label] || ''}"><span>${label}</span>${v == null ? '<span class="mute">—</span><b></b>' : `<span class="bars" aria-label="${v} 分">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= v ? 'f' : ''}"></i>`).join('')}</span><b>${v}</b>`}</div>`;
 
@@ -625,12 +625,12 @@ function compareTable(id) {
     return `<tr class="${isM ? 'm' : isS ? 's' : ''}"><th scope="row" style="font-weight:400">
         <div class="tags" style="margin-bottom:4px">${isM ? '<span class="pill p-brown">最推薦</span>' : isS ? '<span class="pill p-green">搭配</span>' : ''}${b.kind === '官方出版' ? '<span class="pill p-green">官方出版</span>' : ''}${b.is_new ? '<span class="pill p-amber">新</span>' : ''}</div>
         ${b.url ? `<a class="t" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a>` : `<span class="t">${esc(b.title)}</span>`}
-        <div class="mute" style="font-size:12px">${esc([b.publisher, b.author && b.author !== b.publisher ? b.author : '', fmtDate(b.pub_date)].filter(Boolean).join('　•　'))}</div>
+        <div class="mute" style="font-size:12px">${esc([b.publisher, b.author && b.author !== b.publisher ? b.author : '', fmtDate(b.pub_date), b.pages ? `${b.pages} 頁` : ''].filter(Boolean).join('　•　'))}</div>
         <div style="font-size:13px;margin-top:2px">${bookPrice(b) ? `<strong style="font-size:14px">${bookPrice(b)}</strong>` : ''}${b.list_price && b.price && b.list_price !== b.price ? `<span class="mute">（定價 ${money(b.list_price)}）</span>` : ''}<span class="mute">　•　${esc(srcs)}</span></div></th>
       <td><strong style="color:var(--ink2)">${esc(b.btype || '')}</strong></td>
       <td>${scoreCell('時效性', b.fresh)}${scoreCell('入門', b.ent)}${officialCell(b)}</td>
       <td>${scoreCell('重點濃縮', b.conc)}${scoreCell('題量', b.drill)}${scoreCell('一本搞定', b.one)}</td>
-      <td class="mute" style="font-size:12px">${b.reader_n ? `<div class="serif" style="font-size:19px;font-weight:700;color:var(--ink)">${Number(b.reader).toFixed(1)}<span style="font-size:13px;color:#B07A00"> ★</span></div><div>${b.reader_n} 則評價${b.reader_n < 5 ? '・參考性低' : ''}</div>` : b.reader_status === '0 則' ? '書店上 0 則評價' : `無評分來源；${esc((b.reader_note || '').replace(/^只在/, ''))}`}${b.likes ? `<div>♥ ${b.likes} 人喜歡</div>` : ''}</td>
+      <td class="mute" style="font-size:12px">${b.reader_n ? `<div class="serif" style="font-size:19px;font-weight:700;color:var(--ink)">${Number(b.reader).toFixed(1)}<span style="font-size:13px;color:#B07A00"> ★</span></div><div>${b.reader_n} 則評價${b.reader_n < 5 ? '・參考性低' : ''}${b.reader_rank == null ? '<br>評價太少，不列入推薦' : ''}</div>` : b.reader_status === '0 則' ? '書店上 0 則評價' : `無評分來源；${esc((b.reader_note || '').replace(/^只在/, ''))}`}${b.likes ? `<div>♥ ${b.likes} 人喜歡</div>` : ''}</td>
       <td style="font-size:12.5px;color:var(--ink2)"><div>＋ ${esc(b.pro)}<br>－ ${esc(b.con)}</div><div style="margin-top:4px;font-weight:700;color:var(--ink)">適合：${esc(b.fit)}</div></td></tr>`; }).join('');
   return `<div id="cmp" class="fade">
     <div class="pagehead"><div><p class="crumb"><span>挑參考書</span><span>${esc(CERTS[id].name)}</span></p>
@@ -645,10 +645,10 @@ function compareTable(id) {
         <tr><td><strong>書型</strong></td><td>看書名的關鍵字：歷屆、題庫、試題→題庫；速成、重點、總整理→速成；筆記、圖解、闖關→筆記圖解；講義→講義；學習指南與題庫、重點＋試題→重點＋試題；套書、USB、三合一→套書；主辦單位出版的其他書→官方教材。書名裡「送…」「贈…」的贈品說明不算</td><td>書名</td></tr>
         <tr><td><strong>時效性</strong></td><td>書是哪一年的版本（不是購買期限）：今年或明年版 5 分，每舊一年少 1 分（最低 1 分）。先看書名裡的年份（例如 2027、115年版），沒有才用出版日期；都沒有就不評分</td><td>書名、出版日期</td></tr>
         <tr><td><strong>出版（官方／非官方）</strong></td><td>考試主辦單位（研訓院、證基會、保發中心、壽險公會、產險公會）自己出版標「官方」，其他出版社標「非官方」。只看出版單位，不代表非官方的書內容比較差；推薦時官方出版會稍微加分</td><td>出版社、管道</td></tr>
-        <tr><td><strong>入門・重點濃縮・題量・一本搞定</strong></td><td>入門：沒學過的人看不看得懂；重點濃縮：濃縮成重點的程度，越高越薄、讀得越快但細節越少；題量：附的練習題和歷屆試題多不多；一本搞定：只買這本能準備到什麼程度。依書型給固定分數（依序為入門・重點濃縮・題量・一本搞定）：官方教材 4・1・1・2；講義 4・2・3・3；重點＋試題 3・3・4・5；題庫 2・3・5・2；速成 4・5・3・3；筆記圖解 5・5・2・2；套書 4・2・4・5；教科書 3・1・1・1</td><td>由書型推得（不是逐本翻閱）</td></tr>
-        <tr><td><strong>讀者口碑</strong></td><td>同一本書在各書店的讀者星等合併，用加權平均：(5×4.0＋則數×這本平均)÷(5＋則數)，評價越少越接近 4.0★。「書店上 0 則評價」表示有查到、但還沒人評；「無評分來源」表示只在三民或主辦單位書店找到這本書，這些網站沒有讀者評分功能</td><td>博客來、金石堂讀者星等與則數（每次更新重抓）</td></tr>
+        <tr><td><strong>入門・重點濃縮・題量・一本搞定</strong></td><td>入門：沒學過的人看不看得懂，從觀念講起的講義、官方教材最高，講解精簡的速成、只有題目的題庫較低；重點濃縮：寫法只講重點的程度，越高讀得越快但細節越少（依書型推估，不是看頁數；三民有提供頁數的書會另外列出頁數）；題量：附的練習題和歷屆試題多不多；一本搞定：只買這本能準備到什麼程度。依書型給固定分數（依序為入門・重點濃縮・題量・一本搞定）：官方教材 4・1・1・2；講義 5・2・3・3；重點＋試題 3・3・4・5；題庫 1・2・5・2；速成 2・5・3・3；筆記圖解 3・5・2・2；套書 4・2・4・5；教科書 2・1・1・1</td><td>由書型推得（規則式推估，不是逐本翻閱）</td></tr>
+        <tr><td><strong>讀者口碑</strong></td><td>同一本書在各書店的讀者星等合併。全部書的評價合計達 20 則以上時，才用貝氏加權平均：(5×全體平均＋則數×這本平均)÷(5＋則數)，全體平均用這次所有評價實際計算，評價越少越接近全體平均，並列入推薦；不到 20 則時連全體平均都不可靠，只顯示原始星等與則數，不列入推薦（目前就是這種情況）。「書店上 0 則評價」表示有查到、但還沒人評；「無評分來源」表示只在三民或主辦單位書店找到這本書，這些網站沒有讀者評分功能</td><td>博客來、金石堂讀者星等與則數（每次更新重抓）</td></tr>
       </tbody></table>
-      <p class="mute" style="margin-top:8px;font-size:13px">這些分數描述書的用途，不是內容好壞；內容品質需要組員實際翻閱後評分。同一本書在多個管道出現時只列一次，價格以各網站為準。</p></div></details>
+      <p class="mute" style="margin-top:8px;font-size:13px">這些分數描述書的用途，不是內容好壞；書型分數是依書型推估的規則，尚未經組員實際翻閱驗證。同一本書在多個管道出現時只列一次，價格以各網站為準。</p></div></details>
   </div>`;
 }
 
@@ -712,7 +712,7 @@ function planCerts(ids) {
     const cbt = r.opts.filter(o => /電腦/.test(o.mode)), lastCbt = cbt.length ? cbt[cbt.length - 1].date : '';
     if (lastCbt && (!r.pick || r.pick.date > lastCbt) && /研訓院/.test(cbt[0].org))
       r.later = `研訓院電腦應試每月陸續開放（目前排到 ${md(lastCbt)}），之後公告的場次可能更早，更新資料後會重新排。`;
-    if (!r.pick) r.miss = !r.opts.length ? '這次沒有抓到這張證照的場次，請以主辦單位公告為準，更新資料後會重新排。'
+    if (!r.pick) r.miss = !r.opts.length ? (liveFor(r.id).length ? `目前公告的場次都已截止或額滿${r.id === 'invest' ? '（保發中心只列出目前可報名的場次）' : ''}，等下一批場次公告後更新資料會重新排。` : '這次沒有抓到這張證照的場次，請以主辦單位公告為準，更新資料後會重新排。')
       : !r.opts.some(o => !o.reg || o.reg >= today) ? `目前公告的場次報名都已截止${r.id === 'invest' ? '（保發中心只列出目前可報名的場次）' : ''}，等下一批場次公告。`
       : after ? `要先考過${SHORT[PREREQ[r.id]] || CERTS[PREREQ[r.id]].name}（${md(after)}），目前公告的場次排不到那之後。`
       : `目前公告的場次都來不及準備 ${r.weeks} 週（最後一場 ${md(r.opts[r.opts.length - 1].date)}），可以縮短準備時間或等下一批場次。`;
@@ -856,7 +856,7 @@ function booksView() {
     <div class="pagehead"><div><p class="crumb"><span>我的證照</span><span>挑參考書</span></p><h1>找到適合你的參考書</h1><p>選擇已加入的證照，回答三個問題，依書籍屬性獲得建議。</p></div></div>
     ${tabsBar('btab', ids, id)}
     ${recCards(id)}
-    ${can ? `<section class="card"><div class="between"><div><h2 style="font-size:22px;margin-bottom:2px">參考書比較</h2><p class="mute" style="font-size:14px">比較書型、六項屬性評分、讀者口碑及各書優缺點（共 ${n} 本）。</p></div>
+    ${can ? `<section class="card"><div class="between"><div><h2 style="font-size:22px;margin-bottom:2px">參考書比較</h2><p class="mute" style="font-size:14px">比較書型、五項屬性評分與官方／非官方、讀者口碑及各書優缺點（共 ${n} 本）。</p></div>
       <button type="button" class="btn" data-act="cmp" aria-expanded="${S.cmp}">${S.cmp ? '收起比較 ↑' : '查看完整比較 →'}</button></div></section>
       ${S.cmp ? compareTable(id) : ''}` : ''}
   </main>`;
